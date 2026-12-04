@@ -1822,41 +1822,6 @@ END:VEVENT
 BEGIN:VEVENT
 LAST-MODIFIED:20261124T224414Z
 DTSTAMP:20261124T224414Z
-LOCATION:盖恩布里奇球馆\, 印第安纳波利斯\, 印第安纳州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270129T000000Z
-DTEND:20270129T023000Z
-SUMMARY:🏀 洛杉矶湖人 @ 印第安纳步行者
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa884dc5570ac1
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：DAZN-印第安纳步
- 行者\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直播
- ：SiriusXM\, 93.5/107.5 The Fan\, ESPN LA 710/980 KFWB \n\n🗣️ 参
- 与话题 #LakersvPacers\n\n点击观看\nhttps://ecal.ai/f/2pQWfp/3JsHK
- \n\nNBA商店\nhttps://ecal.ai/f/2pQWfS/3JsHK\n\nNBA数据\nhttps://ecal
- .ai/f/2pQWgC/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQWhh/3JsHK\n\nNBA 门
- 票\nhttps://ecal.ai/f/2pQWhN/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQWj
- y/3JsHK\n\nX\nhttps://ecal.ai/f/2pQWkf/3JsHK\n\nInstagram\nhttps://ecal.
- ai/f/2pQWkS/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQWlp/3JsHK\n\n管理我
- 的 ECAL\nhttps://ecal.ai/f/2pQWn8/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
 LOCATION:麦迪逊广场花园\, 纽约\, 纽约州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270131T013000Z
@@ -2436,6 +2401,42 @@ DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, K
  \n\nX\nhttps://ecal.ai/f/2yCzZm/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2y
  CzZq/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2yCzZt/3JsHK\n\n管理我的 ECA
  L\nhttps://ecal.ai/f/2yCzZC/3JsHK\n\n
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:盖恩布里奇球馆\, 印第安纳波利斯\, 印第安纳州
+X-ECAL-SCHEDULE:
+DTSTART:20270129T000000Z
+DTEND:20270129T023000Z
+SUMMARY:🏀 洛杉矶湖人 @ 印第安纳步行者
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa884dc5570ac1
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：WXIN FOX 59/DAZN-印
+ 第安纳步行者\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 
+ 收听直播：SiriusXM\, 93.5/107.5 The Fan\, ESPN LA 710/980 KFWB \n\n
+ 🗣️ 参与话题 #LakersvPacers\n\n点击观看\nhttps://ecal.ai/f/2
+ pQWfp/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQWfS/3JsHK\n\nNBA数据\nh
+ ttps://ecal.ai/f/2pQWgC/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQWhh/3JsHK
+ \n\nNBA 门票\nhttps://ecal.ai/f/2pQWhN/3JsHK\n\nFacebook\nhttps://ecal
+ .ai/f/2pQWjy/3JsHK\n\nX\nhttps://ecal.ai/f/2pQWkf/3JsHK\n\nInstagram\nht
+ tps://ecal.ai/f/2pQWkS/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQWlp/3JsHK\n
+ \n管理我的 ECAL\nhttps://ecal.ai/f/2pQWn8/3JsHK\n\n
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 BEGIN:VALARM
 TRIGGER:-P1DT
