@@ -5,182 +5,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:洛杉矶湖人赛程（中文）
 X-Built-On-Cache-Miss:true
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Mortgage Matchup Center\, 菲尼克斯\, 亚利桑那州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261115T210000Z
-DTEND:20261115T233000Z
-SUMMARY:🏀 洛杉矶湖人 @ 菲尼克斯太阳
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa884dc5570ab0
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：3TV / AZFS\, Spectrum 
- SportsNet\, 菲尼克斯太阳+\, Spectrum SportsNet+\n\n📻 收听直
- 播：SiriusXM\, ESPN Phoenix 620 AM / S: KSUN 1400AM\, ESPN LA 710/980 
- KFWB \n\n🗣️ 参与话题 #LakersvSuns\n\n点击观看\nhttps://ecal
- .ai/f/2pQPQN/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQPSz/3JsHK\n\nNBA
- 数据\nhttps://ecal.ai/f/2pQPTk/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQ
- PV8/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQPVG/3JsHK\n\nFacebook\nhtt
- ps://ecal.ai/f/2pQPWD/3JsHK\n\nX\nhttps://ecal.ai/f/2pQPXz/3JsHK\n\nInst
- agram\nhttps://ecal.ai/f/2pQPYb/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQPY
- X/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQQ2c/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261118T040000Z
-DTEND:20261118T063000Z
-SUMMARY:🏀 夏洛特黄蜂 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa884dc5570ab1
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBC\, Peacock\, Spectr
- um SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, ESP
- N LA 710/980 KFWB\, WFNZ 92.7 FM \n\n🗣️ 参与话题 #HornetsvLaker
- s\n\n点击观看\nhttps://ecal.ai/f/2pQQ33/3JsHK\n\nNBA商店\nhttps://
- ecal.ai/f/2pQQ3P/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQQ4v/3JsHK\n\nN
- BA App\nhttps://ecal.ai/f/2pQQ54/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/
- 2pQQ5K/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQQ6L/3JsHK\n\nX\nhttps://e
- cal.ai/f/2pQQ7t/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQQ82/3JsHK\n\nTi
- kTok\nhttps://ecal.ai/f/2pQQ8H/3JsHK\n\n管理我的 ECAL\nhttps://ecal.
- ai/f/2pQQbG/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261119T030000Z
-DTEND:20261119T053000Z
-SUMMARY:🏀 犹他爵士 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa8848aa150b0a
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, K
- JZZ\, Spectrum SportsNet+\, 犹他爵士+\n\n📻 收听直播：SiriusX
- M\, ESPN LA 710/980 KFWB\, KSL 97.5 FM / S: KTUB \n\n🗣️ 参与话
- 题 #JazzvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQQcl/3JsHK\n\nNBA
- 商店\nhttps://ecal.ai/f/2pQQdb/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2
- pQQf3/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQQfC/3JsHK\n\nNBA 门票\nht
- tps://ecal.ai/f/2pQQgq/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQQhf/3JsHK
- \n\nX\nhttps://ecal.ai/f/2pQQhR/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2p
- QQjJ/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQQkx/3JsHK\n\n管理我的 ECA
- L\nhttps://ecal.ai/f/2pQQms/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261121T030000Z
-DTEND:20261121T053000Z
-SUMMARY:🏀 萨克拉门托国王 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7c99b154aa884cc92d1f0e
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA杯\, 西部C组  \n\n▶️ 观看直播：Spectrum Sport
- sNet\, NBCSCA/PCK-萨克拉门托国王\, Spectrum SportsNet+\n\n📻 
- 收听直播：SiriusXM\, ESPN LA 710/980 KFWB\, 萨克拉门托国王 R
- adio \n\n🗣️ 参与话题 #KingsvLakers\n\n点击观看\nhttps://eca
- l.ai/f/2nvsY3/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2nvsYH/3JsHK\n\nNBA
- 数据\nhttps://ecal.ai/f/2nvsZ3/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2nv
- sZq/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2nvsZQ/3JsHK\n\nFacebook\nhtt
- ps://ecal.ai/f/2nvt1p/3JsHK\n\nX\nhttps://ecal.ai/f/2nvt1K/3JsHK\n\nInst
- agram\nhttps://ecal.ai/f/2nvt23/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2nvt2
- v/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2nvt3x/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:弗罗斯特银行中心\, 圣安东尼奥\, 德克萨斯州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261128T023000Z
-DTEND:20261128T050000Z
-SUMMARY:🏀 洛杉矶湖人 @ 圣安东尼奥马刺
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7c99b154aa884cc92d1f0f
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA杯\, 西部C组  \n\n▶️ 观看直播：Prime Video\n\
- n📻 收听直播：SiriusXM\, WOAI/KXTN\, ESPN LA 710/980 KFWB \n\n
- 🗣️ 参与话题 #LakersvSpurs\n\n点击观看\nhttps://ecal.ai/f/2n
- vt45/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2nvt4t/3JsHK\n\nNBA数据\nht
- tps://ecal.ai/f/2nvt4P/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2nvt58/3JsHK\
- n\nNBA 门票\nhttps://ecal.ai/f/2nvt5w/3JsHK\n\nFacebook\nhttps://ecal.
- ai/f/2nvt5V/3JsHK\n\nX\nhttps://ecal.ai/f/2nvt68/3JsHK\n\nInstagram\nhtt
- ps://ecal.ai/f/2nvt6m/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2nvt6F/3JsHK\n\
- n管理我的 ECAL\nhttps://ecal.ai/f/2nvt7Y/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:联邦快递球馆\, 孟菲斯\, 田纳西州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20261129T210000Z
@@ -214,29 +40,29 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:冰沙王中心\, 新奥尔良\, 路易斯安那州
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Paycom中心\, 俄克拉荷马城\, 俄克拉荷马州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261203T010000Z
-DTEND:20261203T033000Z
-SUMMARY:🏀 洛杉矶湖人 @ 新奥尔良鹈鹕
+DTSTART:20261207T000000Z
+DTEND:20261207T023000Z
+SUMMARY:🏀 洛杉矶湖人 @ 俄克拉荷马雷霆
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7e30cd54aa8848aa150b0c
+UID:6b0aa3d654aa88396b203e8c
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：GCSEN / WVUE\, Spectru
- m SportsNet\, 新奥尔良鹈鹕+\, Spectrum SportsNet+\n\n📻 收听
- 直播：SiriusXM\, WWL 870 AM / 105.3 FM\, ESPN LA 710/980 KFWB \n\n
- 🗣️ 参与话题 #LakersvPelicans\n\n点击观看\nhttps://ecal.ai/f
- /2pQQXV/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQQYy/3JsHK\n\nNBA数据\
- nhttps://ecal.ai/f/2pQQZd/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQQZM/3Js
- HK\n\nNBA 门票\nhttps://ecal.ai/f/2pQR1x/3JsHK\n\nFacebook\nhttps://ec
- al.ai/f/2pQR2G/3JsHK\n\nX\nhttps://ecal.ai/f/2pQR3g/3JsHK\n\nInstagram\n
- https://ecal.ai/f/2pQR47/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQR4G/3JsHK
- \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQR6P/3JsHK\n\n
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：KSBI 俄克拉荷马
+ 雷霆\, Spectrum SportsNet\, 俄克拉荷马雷霆+\, Spectrum SportsNe
+ t+\n\n📻 收听直播：SiriusXM\, WWLS/WKY\, ESPN LA 710/980 KFWB \n\
+ n🗣️ 参与话题 #LakersvThunder\n\n点击观看\nhttps://ecal.ai/f
+ /2yCzXQ/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2yCzXW/3JsHK\n\nNBA数据\
+ nhttps://ecal.ai/f/2yCzY7/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2yCzY9/3Js
+ HK\n\nNBA 门票\nhttps://ecal.ai/f/2yCzYf/3JsHK\n\nFacebook\nhttps://ec
+ al.ai/f/2yCzYk/3JsHK\n\nX\nhttps://ecal.ai/f/2yCzYp/3JsHK\n\nInstagram\n
+ https://ecal.ai/f/2yCzYt/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2yCzYD/3JsHK
+ \n\n管理我的 ECAL\nhttps://ecal.ai/f/2yCzYS/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -249,8 +75,43 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20261211T030000Z
+DTEND:20261211T053000Z
+SUMMARY:🏀 犹他爵士 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6b0aa3d654aa88396b203e8d
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, K
+ JZZ\, Spectrum SportsNet+\, 犹他爵士+\n\n📻 收听直播：SiriusX
+ M\, ESPN LA 710/980 KFWB\, KSL 97.5 FM / S: KTUB \n\n🗣️ 参与话
+ 题 #JazzvLakers\n\n点击观看\nhttps://ecal.ai/f/2yCzZ1/3JsHK\n\nNBA
+ 商店\nhttps://ecal.ai/f/2yCzZ5/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2
+ yCzZ8/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2yCzZc/3JsHK\n\nNBA 门票\nht
+ tps://ecal.ai/f/2yCzZg/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2yCzZj/3JsHK
+ \n\nX\nhttps://ecal.ai/f/2yCzZm/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2y
+ CzZq/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2yCzZt/3JsHK\n\n管理我的 ECA
+ L\nhttps://ecal.ai/f/2yCzZC/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20261215T030000Z
@@ -284,8 +145,8 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:标靶中心\, 明尼阿波利斯\, 明尼苏达州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20261217T023000Z
@@ -319,8 +180,43 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:标靶中心\, 明尼阿波利斯\, 明尼苏达州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20261219T010000Z
+DTEND:20261219T033000Z
+SUMMARY:🏀 洛杉矶湖人 @ 明尼苏达森林狼
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa8848aa150b0d
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：KARE 11/DAZN-明尼苏
+ 达森林狼\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听
+ 直播：SiriusXM\, 830 WCCO\, ESPN LA 710/980 KFWB \n\n🗣️ 参与
+ 话题 #LakersvWolves\n\n点击观看\nhttps://ecal.ai/f/2pQRtW/3JsHK\n\
+ nNBA商店\nhttps://ecal.ai/f/2pQRvs/3JsHK\n\nNBA数据\nhttps://ecal.ai
+ /f/2pQRvX/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQRwy/3JsHK\n\nNBA 门票
+ \nhttps://ecal.ai/f/2pQRxj/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQRyg/3
+ JsHK\n\nX\nhttps://ecal.ai/f/2pQRz4/3JsHK\n\nInstagram\nhttps://ecal.ai/
+ f/2pQRBp/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQRCB/3JsHK\n\n管理我的
+  ECAL\nhttps://ecal.ai/f/2pQRFB/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:波尔球馆\, 丹佛\, 科罗拉多州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20261220T020000Z
@@ -354,183 +250,8 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270115T030000Z
-DTEND:20270115T053000Z
-SUMMARY:🏀 奥兰多魔术 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa8848ac4b21d9
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBA TV\, Spectrum Spor
- tsNet\, MagicTV 27/DAZN-奥兰多魔术\, Spectrum SportsNet+\n\n📻 
- 收听直播：SiriusXM\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 
- #MagicvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQVbR/3JsHK\n\nNBA商
- 店\nhttps://ecal.ai/f/2pQVcB/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQV
- d9/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQVdQ/3JsHK\n\nNBA 门票\nhttps
- ://ecal.ai/f/2pQVfv/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQVgN/3JsHK\n\
- nX\nhttps://ecal.ai/f/2pQVhn/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQVh
- V/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQVjz/3JsHK\n\n管理我的 ECAL\n
- https://ecal.ai/f/2pQVlz/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261222T030000Z
-DTEND:20261222T053000Z
-SUMMARY:🏀 印第安纳步行者 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa8848aa150b0e
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBA TV\, Spectrum Spor
- tsNet\, DAZN-印第安纳步行者\, Spectrum SportsNet+\n\n📻 收听
- 直播：SiriusXM\, ESPN LA 710/980 KFWB\, 93.5/107.5 The Fan \n\n🗣
- ️ 参与话题 #PacersvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQRG
- s/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQRGP/3JsHK\n\nNBA数据\nhttps
- ://ecal.ai/f/2pQRHv/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQRJk/3JsHK\n\n
- NBA 门票\nhttps://ecal.ai/f/2pQRK5/3JsHK\n\nFacebook\nhttps://ecal.ai/
- f/2pQRLj/3JsHK\n\nX\nhttps://ecal.ai/f/2pQRLX/3JsHK\n\nInstagram\nhttps:
- //ecal.ai/f/2pQRMJ/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQRNr/3JsHK\n\n
- 管理我的 ECAL\nhttps://ecal.ai/f/2pQRQR/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:光谱中心\, 夏洛特\, 北卡罗来纳州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270201T000000Z
-DTEND:20270201T023000Z
-SUMMARY:🏀 洛杉矶湖人 @ 夏洛特黄蜂
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa884dc5570ac3
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：DAZN-夏洛特黄蜂\,
-  Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusX
- M\, WFNZ 92.7 FM\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #Lakers
- vHornets\n\n点击观看\nhttps://ecal.ai/f/2pQWz3/3JsHK\n\nNBA商店\nh
- ttps://ecal.ai/f/2pQWzD/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQWBN/3Js
- HK\n\nNBA App\nhttps://ecal.ai/f/2pQWCc/3JsHK\n\nNBA 门票\nhttps://eca
- l.ai/f/2pQWCZ/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQWDR/3JsHK\n\nX\nht
- tps://ecal.ai/f/2pQWFl/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQWG5/3JsH
- K\n\nTikTok\nhttps://ecal.ai/f/2pQWGG/3JsHK\n\n管理我的 ECAL\nhttps:
- //ecal.ai/f/2pQWJZ/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:巴克莱中心\, 布鲁克林\, 纽约州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270205T003000Z
-DTEND:20270205T030000Z
-SUMMARY:🏀 洛杉矶湖人 @ 布鲁克林篮网
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21dd
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：YES / DAZN\, Spectrum 
- SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, 101.9 
- FM / 660 AM\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #LakersvNets
- \n\n点击观看\nhttps://ecal.ai/f/2pQWXx/3JsHK\n\nNBA商店\nhttps://e
- cal.ai/f/2pQWYg/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQWYQ/3JsHK\n\nNB
- A App\nhttps://ecal.ai/f/2pQWZr/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2
- pQWZY/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQX2b/3JsHK\n\nX\nhttps://ec
- al.ai/f/2pQX2W/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQX3H/3JsHK\n\nTik
- Tok\nhttps://ecal.ai/f/2pQX4k/3JsHK\n\n管理我的 ECAL\nhttps://ecal.a
- i/f/2pQX6s/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261224T030000Z
-DTEND:20261224T053000Z
-SUMMARY:🏀 丹佛掘金 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa884dc5570ab7
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Prime Video\, Spectrum
-  SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, ESPN 
- LA 710/980 KFWB\, Altitude Sports Radio 92.5 FM \n\n🗣️ 参与话题
-  #NuggetsvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQS2T/3JsHK\n\nNBA
- 商店\nhttps://ecal.ai/f/2pQS3x/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2
- pQS4y/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQS5c/3JsHK\n\nNBA 门票\nht
- tps://ecal.ai/f/2pQS5Y/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQS6S/3JsHK
- \n\nX\nhttps://ecal.ai/f/2pQS7D/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2p
- QS8d/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQS9d/3JsHK\n\n管理我的 ECA
- L\nhttps://ecal.ai/f/2pQSbZ/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20261228T020000Z
@@ -564,43 +285,8 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:冰沙王中心\, 新奥尔良\, 路易斯安那州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270101T010000Z
-DTEND:20270101T033000Z
-SUMMARY:🏀 洛杉矶湖人 @ 新奥尔良鹈鹕
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa8848aa150b0f
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：GCSEN / WVUE\, Spectru
- m SportsNet\, 新奥尔良鹈鹕+\, Spectrum SportsNet+\n\n📻 收听
- 直播：SiriusXM\, WWL 870 AM / 105.3 FM\, ESPN LA 710/980 KFWB \n\n
- 🗣️ 参与话题 #LakersvPelicans\n\n点击观看\nhttps://ecal.ai/f
- /2pQSzL/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQSBv/3JsHK\n\nNBA数据\
- nhttps://ecal.ai/f/2pQSC5/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQSCF/3Js
- HK\n\nNBA 门票\nhttps://ecal.ai/f/2pQSDj/3JsHK\n\nFacebook\nhttps://ec
- al.ai/f/2pQSFp/3JsHK\n\nX\nhttps://ecal.ai/f/2pQSG8/3JsHK\n\nInstagram\n
- https://ecal.ai/f/2pQSH4/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQSHS/3JsHK
- \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQSMm/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:联合中心\, 芝加哥\, 伊利诺伊州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270103T010000Z
@@ -634,77 +320,8 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:丰业银行球馆\, 多伦多\, 安大略省
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270104T000000Z
-DTEND:20270104T023000Z
-SUMMARY:🏀 洛杉矶湖人 @ 多伦多猛龙
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa884dc5570abb
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, S
- pectrum SportsNet+\n\n📻 收听直播：SiriusXM\, ESPN LA 710/980 KFW
- B \n\n🗣️ 参与话题 #LakersvRaptors\n\n点击观看\nhttps://ecal
- .ai/f/2pQSZ4/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQSZF/3JsHK\n\nNBA
- 数据\nhttps://ecal.ai/f/2pQT1q/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQ
- T22/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQT2D/3JsHK\n\nFacebook\nhtt
- ps://ecal.ai/f/2pQT3y/3JsHK\n\nX\nhttps://ecal.ai/f/2pQT4j/3JsHK\n\nInst
- agram\nhttps://ecal.ai/f/2pQT53/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQT5
- R/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQT7Z/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Fiserv Forum\, 密尔沃基\, 威斯康星州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261112T010000Z
-DTEND:20261112T033000Z
-SUMMARY:🏀 洛杉矶湖人 @ 密尔沃基雄鹿
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa884dc5570aaf
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：MY24\, Spectrum Sports
- Net\, 密尔沃基雄鹿+\, Spectrum SportsNet+\n\n📻 收听直播：S
- iriusXM\, AM 620 WTMJ\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #L
- akersvBucks\n\n点击观看\nhttps://ecal.ai/f/2pQPwD/3JsHK\n\nNBA商店
- \nhttps://ecal.ai/f/2pQPx1/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQPxB/
- 3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQPxZ/3JsHK\n\nNBA 门票\nhttps://
- ecal.ai/f/2pQPyx/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQPzQ/3JsHK\n\nX\
- nhttps://ecal.ai/f/2pQPBn/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQPBV/3
- JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQPCq/3JsHK\n\n管理我的 ECAL\nhtt
- ps://ecal.ai/f/2pQPFt/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:第一资本球馆\, 华盛顿\, 华盛顿哥伦比亚特区
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270106T000000Z
@@ -738,8 +355,8 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270108T030000Z
@@ -773,8 +390,8 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270109T030000Z
@@ -808,29 +425,29 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Intuit Dome球馆\, Inglewood\, 加利福尼亚州
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:摩达中心\, 波特兰\, 俄勒冈州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270112T033000Z
-DTEND:20270112T060000Z
-SUMMARY:🏀 洛杉矶湖人 @ 洛杉矶快船
+DTSTART:20270114T030000Z
+DTEND:20270114T053000Z
+SUMMARY:🏀 洛杉矶湖人 @ 波特兰开拓者
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7e30cd54aa8848ac4b21d8
+UID:6a7e30cd54aa884dc5570abd
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ClipperVision\, Spectr
- um SportsNet\, ClipperVision\, Spectrum SportsNet+\n\n📻 收听直播
- ：SiriusXM\, AM 570 LA Sports / 1330 AM (S)\, ESPN LA 710/980 KFWB \n\n
- 🗣️ 参与话题 #LakersvClippers\n\n点击观看\nhttps://ecal.ai/f
- /2pQTG3/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQTGR/3JsHK\n\nNBA数据\
- nhttps://ecal.ai/f/2pQTHp/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQTJ3/3Js
- HK\n\nNBA 门票\nhttps://ecal.ai/f/2pQTJN/3JsHK\n\nFacebook\nhttps://ec
- al.ai/f/2pQTL1/3JsHK\n\nX\nhttps://ecal.ai/f/2pQTLL/3JsHK\n\nInstagram\n
- https://ecal.ai/f/2pQTMr/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQTNd/3JsHK
- \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQTQy/3JsHK\n\n
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：KUNP\, Spectrum Sports
+ Net\, BlazerVision\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM
+ \, Rip City Radio 620\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #L
+ akersvBlazers\n\n点击观看\nhttps://ecal.ai/f/2pQTRM/3JsHK\n\nNBA商
+ 店\nhttps://ecal.ai/f/2pQTSt/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQT
+ Tm/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQTV9/3JsHK\n\nNBA 门票\nhttps
+ ://ecal.ai/f/2pQTVP/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQTWJ/3JsHK\n\
+ nX\nhttps://ecal.ai/f/2pQTXs/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQTY
+ f/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQTZ3/3JsHK\n\n管理我的 ECAL\n
+ https://ecal.ai/f/2pQV2c/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -843,29 +460,28 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:大通中心\, 旧金山\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270123T030000Z
-DTEND:20270123T053000Z
-SUMMARY:🏀 萨克拉门托国王 @ 洛杉矶湖人
+DTSTART:20270122T030000Z
+DTEND:20270122T053000Z
+SUMMARY:🏀 洛杉矶湖人 @ 金州勇士
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7e30cd54aa8848ac4b21dc
+UID:6a7e30cd54aa8848ac4b21db
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, N
- BCSCA/PCK-萨克拉门托国王\, Spectrum SportsNet+\n\n📻 收听直
- 播：SiriusXM\, ESPN LA 710/980 KFWB\, 萨克拉门托国王 Radio \n\n
- 🗣️ 参与话题 #KingsvLakers\n\n点击观看\nhttps://ecal.ai/f/2p
- QVJ7/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQVJB/3JsHK\n\nNBA数据\nht
- tps://ecal.ai/f/2pQVKh/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQVL4/3JsHK\
- n\nNBA 门票\nhttps://ecal.ai/f/2pQVLX/3JsHK\n\nFacebook\nhttps://ecal.
- ai/f/2pQVNg/3JsHK\n\nX\nhttps://ecal.ai/f/2pQVP1/3JsHK\n\nInstagram\nhtt
- ps://ecal.ai/f/2pQVQ1/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQVQs/3JsHK\n\
- n管理我的 ECAL\nhttps://ecal.ai/f/2pQVSW/3JsHK\n\n
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Prime Video\n\n📻 
+ 收听直播：SiriusXM\, 95.7 The Game\, ESPN LA 710/980 KFWB \n\n🗣
+ ️ 参与话题 #LakersvWarriors\n\n点击观看\nhttps://ecal.ai/f/2pQ
+ VwD/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQVxg/3JsHK\n\nNBA数据\nhtt
+ ps://ecal.ai/f/2pQVy1/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQVyw/3JsHK\n
+ \nNBA 门票\nhttps://ecal.ai/f/2pQVzg/3JsHK\n\nFacebook\nhttps://ecal.a
+ i/f/2pQVBY/3JsHK\n\nX\nhttps://ecal.ai/f/2pQVCs/3JsHK\n\nInstagram\nhttp
+ s://ecal.ai/f/2pQVD6/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQVDS/3JsHK\n\n
+ 管理我的 ECAL\nhttps://ecal.ai/f/2pQVHb/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -878,845 +494,8 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270211T030000Z
-DTEND:20270211T053000Z
-SUMMARY:🏀 洛杉矶快船 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21df
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ESPN\, Spectrum Sports
- Net\, KTLA\, Spectrum SportsNet+\, ClipperVision\n\n📻 收听直播：
- SiriusXM\, ESPN LA 710/980 KFWB\, AM 570 LA Sports / 1330 AM (S) \n\n
- 🗣️ 参与话题 #ClippersvLakers\n\n点击观看\nhttps://ecal.ai/f
- /2pQXFM/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQXGt/3JsHK\n\nNBA数据\
- nhttps://ecal.ai/f/2pQXHj/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQXHJ/3Js
- HK\n\nNBA 门票\nhttps://ecal.ai/f/2pQXJs/3JsHK\n\nFacebook\nhttps://ec
- al.ai/f/2pQXKr/3JsHK\n\nX\nhttps://ecal.ai/f/2pQXLd/3JsHK\n\nInstagram\n
- https://ecal.ai/f/2pQXLV/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQXMB/3JsHK
- \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQXPW/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270219T030000Z
-DTEND:20270219T053000Z
-SUMMARY:🏀 休斯顿火箭 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa884dc5570ac8
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Prime Video\, Spectrum
-  SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, ESPN 
- LA 710/980 KFWB\, 790 AM / 740 AM / 101.7 FM \n\n🗣️ 参与话题 #R
- ocketsvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQY1g/3JsHK\n\nNBA商
- 店\nhttps://ecal.ai/f/2pQY1Q/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQY
- 2p/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQY3b/3JsHK\n\nNBA 门票\nhttps
- ://ecal.ai/f/2pQY3H/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQY4B/3JsHK\n\
- nX\nhttps://ecal.ai/f/2pQY56/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQY5
- N/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQY6t/3JsHK\n\n管理我的 ECAL\n
- https://ecal.ai/f/2pQY8J/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:波尔球馆\, 丹佛\, 科罗拉多州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270227T030000Z
-DTEND:20270227T053000Z
-SUMMARY:🏀 洛杉矶湖人 @ 丹佛掘金
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21e0
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ESPN\, Altitude/Altitu
- de+\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：Si
- riusXM\, Altitude Sports Radio 92.5 FM\, ESPN LA 710/980 KFWB \n\n🗣
- ️ 参与话题 #LakersvNuggets\n\n点击观看\nhttps://ecal.ai/f/2pQY
- 9G/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQY9W/3JsHK\n\nNBA数据\nhttp
- s://ecal.ai/f/2pQYbs/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQYcd/3JsHK\n\
- nNBA 门票\nhttps://ecal.ai/f/2pQYcP/3JsHK\n\nFacebook\nhttps://ecal.ai
- /f/2pQYdP/3JsHK\n\nX\nhttps://ecal.ai/f/2pQYft/3JsHK\n\nInstagram\nhttps
- ://ecal.ai/f/2pQYgb/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQYgN/3JsHK\n\n
- 管理我的 ECAL\nhttps://ecal.ai/f/2pQYjM/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:美国航空中心\, 达拉斯\, 德克萨斯州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270228T203000Z
-DTEND:20270228T230000Z
-SUMMARY:🏀 洛杉矶湖人 @ 达拉斯独行侠
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa884dc5570ac9
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ABC\n\n📻 收听直
- 播：ESPN Radio\, SiriusXM\, 105.3 The Fan / S: KFZO-FM\, ESPN LA 710/9
- 80 KFWB \n\n🗣️ 参与话题 #LakersvMavs\n\n点击观看\nhttps://e
- cal.ai/f/2pQYkB/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQYlg/3JsHK\n\nNB
- A数据\nhttps://ecal.ai/f/2pQYmg/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2p
- QYmS/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQYnz/3JsHK\n\nFacebook\nht
- tps://ecal.ai/f/2pQYqy/3JsHK\n\nX\nhttps://ecal.ai/f/2pQYrp/3JsHK\n\nIns
- tagram\nhttps://ecal.ai/f/2pQYs6/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQY
- sP/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQYvZ/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270307T013000Z
-DTEND:20270307T040000Z
-SUMMARY:🏀 俄克拉荷马雷霆 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21e3
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ABC\n\n📻 收听直
- 播：ESPN Radio\, SiriusXM\, ESPN LA 710/980 KFWB\, WWLS 98.1FM 俄克
- 拉荷马雷霆 \n\n🗣️ 参与话题 #ThundervLakers\n\n点击观看
- \nhttps://ecal.ai/f/2pQYSF/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQYVg/
- 3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQYVX/3JsHK\n\nNBA App\nhttps://e
- cal.ai/f/2pQYWD/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQYX8/3JsHK\n\nF
- acebook\nhttps://ecal.ai/f/2pQYY4/3JsHK\n\nX\nhttps://ecal.ai/f/2pQYYz/3
- JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQYZ8/3JsHK\n\nTikTok\nhttps://eca
- l.ai/f/2pQYZY/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQZ39/3JsHK
- \n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270308T033000Z
-DTEND:20270308T060000Z
-SUMMARY:🏀 布鲁克林篮网 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21e4
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, Y
- ES / DAZN\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, ESPN L
- A 710/980 KFWB\, 101.9 FM / 660 AM \n\n🗣️ 参与话题 #NetsvLakers
- \n\n点击观看\nhttps://ecal.ai/f/2pQZ3V/3JsHK\n\nNBA商店\nhttps://e
- cal.ai/f/2pQZ4y/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQZ5w/3JsHK\n\nNB
- A App\nhttps://ecal.ai/f/2pQZ61/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2
- pQZ6R/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQZ7L/3JsHK\n\nX\nhttps://ec
- al.ai/f/2pQZ8n/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQZ8X/3JsHK\n\nTik
- Tok\nhttps://ecal.ai/f/2pQZ9G/3JsHK\n\n管理我的 ECAL\nhttps://ecal.a
- i/f/2pQZcH/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270312T030000Z
-DTEND:20270312T053000Z
-SUMMARY:🏀 纽约尼克斯 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa884dc5570aca
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Prime Video\, MSG / DA
- ZN\n\n📻 收听直播：SiriusXM\, ESPN LA 710/980 KFWB\, 880 ESPN New
-  York \n\n🗣️ 参与话题 #KnicksvLakers\n\n点击观看\nhttps://e
- cal.ai/f/2pQZdM/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQZfh/3JsHK\n\nNB
- A数据\nhttps://ecal.ai/f/2pQZfL/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2p
- QZgm/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQZhb/3JsHK\n\nFacebook\nht
- tps://ecal.ai/f/2pQZj1/3JsHK\n\nX\nhttps://ecal.ai/f/2pQZjs/3JsHK\n\nIns
- tagram\nhttps://ecal.ai/f/2pQZk7/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQZ
- kY/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQZmR/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270315T020000Z
-DTEND:20270315T043000Z
-SUMMARY:🏀 金州勇士 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa884dc5570acb
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBC\, Peacock\, Telemu
- ndo\n\n📻 收听直播：SiriusXM\, ESPN LA 710/980 KFWB\, 95.7 The Ga
- me \n\n🗣️ 参与话题 #WarriorsvLakers\n\n点击观看\nhttps://ec
- al.ai/f/2pQZNR/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQZPt/3JsHK\n\nNBA
- 数据\nhttps://ecal.ai/f/2pQZQ6/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQ
- ZQM/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQZRp/3JsHK\n\nFacebook\nhtt
- ps://ecal.ai/f/2pQZSw/3JsHK\n\nX\nhttps://ecal.ai/f/2pQZSV/3JsHK\n\nInst
- agram\nhttps://ecal.ai/f/2pQZTv/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQZV
- f/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQZXp/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270320T020000Z
-DTEND:20270320T043000Z
-SUMMARY:🏀 亚特兰大老鹰 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21e7
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, A
- NF / Peachtree Sports Net / Prime Video - 亚特兰大老鹰\, Spectrum 
- SportsNet+\n\n📻 收听直播：SiriusXM\, ESPN LA 710/980 KFWB\, WZGC
-  \n\n🗣️ 参与话题 #HawksvLakers\n\n点击观看\nhttps://ecal.ai
- /f/2pR186/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pR18Z/3JsHK\n\nNBA数
- 据\nhttps://ecal.ai/f/2pR19y/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR1bd
- /3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pR1bP/3JsHK\n\nFacebook\nhttps:
- //ecal.ai/f/2pR1cS/3JsHK\n\nX\nhttps://ecal.ai/f/2pR1dC/3JsHK\n\nInstagr
- am\nhttps://ecal.ai/f/2pR1f9/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR1fY/3
- JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR1hX/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270322T020000Z
-DTEND:20270322T043000Z
-SUMMARY:🏀 达拉斯独行侠 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21e8
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBC\, Peacock\n\n📻 
- 收听直播：SiriusXM\, ESPN LA 710/980 KFWB\, 105.3 The Fan / S: KFZO
- -FM \n\n🗣️ 参与话题 #MavsvLakers\n\n点击观看\nhttps://ecal.
- ai/f/2pR1k5/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pR1kP/3JsHK\n\nNBA数
- 据\nhttps://ecal.ai/f/2pR1lv/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR1lY
- /3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pR1mz/3JsHK\n\nFacebook\nhttps:
- //ecal.ai/f/2pR1nT/3JsHK\n\nX\nhttps://ecal.ai/f/2pR1pB/3JsHK\n\nInstagr
- am\nhttps://ecal.ai/f/2pR1qk/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR1r1/3
- JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR1tj/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:卡西亚中心\, 迈阿密\, 佛罗里达州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270324T000000Z
-DTEND:20270324T023000Z
-SUMMARY:🏀 洛杉矶湖人 @ 迈阿密热火
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa884dc5570acd
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBC\, Peacock\, WPLG L
- ocal 10/Local10+ Platinum\, Spectrum SportsNet\, Spectrum SportsNet+\n\n
- 📻 收听直播：ESPN Radio\, SiriusXM\, FM 104.3 WQAM / S: WAQI 710\
- , ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #LakersvHeat\n\n点击
- 观看\nhttps://ecal.ai/f/2pR1wk/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2
- pR1x8/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pR1xK/3JsHK\n\nNBA App\nhtt
- ps://ecal.ai/f/2pR1yx/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pR1zh/3JsH
- K\n\nFacebook\nhttps://ecal.ai/f/2pR1BC/3JsHK\n\nX\nhttps://ecal.ai/f/2p
- R1Cg/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pR1CW/3JsHK\n\nTikTok\nhttps
- ://ecal.ai/f/2pR1DK/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR1H3
- /3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Rocket Arena\, 克利夫兰\, 俄亥俄州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270325T230000Z
-DTEND:20270326T013000Z
-SUMMARY:🏀 洛杉矶湖人 @ 克利夫兰骑士
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa884dc5570ace
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：DAZN-克利夫兰骑
- 士\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：Si
- riusXM\, WTAM 1100 / 100.7 WMMS / S: La Mega 1300\, ESPN LA 710/980 KFWB
-  \n\n🗣️ 参与话题 #LakersvCavs\n\n点击观看\nhttps://ecal.ai/
- f/2pR1Rh/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pR1S2/3JsHK\n\nNBA数据
- \nhttps://ecal.ai/f/2pR1SG/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR1Th/3J
- sHK\n\nNBA 门票\nhttps://ecal.ai/f/2pR1TQ/3JsHK\n\nFacebook\nhttps://e
- cal.ai/f/2pR1Vv/3JsHK\n\nX\nhttps://ecal.ai/f/2pR1W8/3JsHK\n\nInstagram\
- nhttps://ecal.ai/f/2pR1WY/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR1XG/3JsH
- K\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR21c/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:丰田中心\, 休斯顿\, 德克萨斯州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270328T190000Z
-DTEND:20270328T213000Z
-SUMMARY:🏀 洛杉矶湖人 @ 休斯顿火箭
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa884dc5570acf
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ESPN\, SCHN/SCHN+\, Sp
- ectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\,
-  790 AM / 740 AM / 101.7 FM\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话
- 题 #LakersvRockets\n\n点击观看\nhttps://ecal.ai/f/2pR22q/3JsHK\n\nN
- BA商店\nhttps://ecal.ai/f/2pR24d/3JsHK\n\nNBA数据\nhttps://ecal.ai/f
- /2pR24R/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR25y/3JsHK\n\nNBA 门票\n
- https://ecal.ai/f/2pR266/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pR278/3Js
- HK\n\nX\nhttps://ecal.ai/f/2pR27S/3JsHK\n\nInstagram\nhttps://ecal.ai/f/
- 2pR28H/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR29X/3JsHK\n\n管理我的 E
- CAL\nhttps://ecal.ai/f/2pR2cN/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:联邦快递球馆\, 孟菲斯\, 田纳西州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270331T000000Z
-DTEND:20270331T023000Z
-SUMMARY:🏀 洛杉矶湖人 @ 孟菲斯灰熊
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21e9
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：DAZN-孟菲斯灰熊\,
-  Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusX
- M\, ESPN 92.9FM/680AM\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #L
- akersvGrizzlies\n\n点击观看\nhttps://ecal.ai/f/2pR1HR/3JsHK\n\nNBA
- 商店\nhttps://ecal.ai/f/2pR1Js/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2
- pR1K8/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR1Kt/3JsHK\n\nNBA 门票\nht
- tps://ecal.ai/f/2pR1Ld/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pR1M7/3JsHK
- \n\nX\nhttps://ecal.ai/f/2pR1My/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2p
- R1Nm/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR1NN/3JsHK\n\n管理我的 ECA
- L\nhttps://ecal.ai/f/2pR1Qx/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270407T020000Z
-DTEND:20270407T043000Z
-SUMMARY:🏀 达拉斯独行侠 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21ec
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, K
- FAA\, Spectrum SportsNet+\, MavsTV+\n\n📻 收听直播：SiriusXM\, ES
- PN LA 710/980 KFWB\, 105.3 The Fan / S: KFZO-FM \n\n🗣️ 参与话题
-  #MavsvLakers\n\n点击观看\nhttps://ecal.ai/f/2pR2DW/3JsHK\n\nNBA商
- 店\nhttps://ecal.ai/f/2pR2Fv/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pR2
- Gj/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR2GV/3JsHK\n\nNBA 门票\nhttps
- ://ecal.ai/f/2pR2HB/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pR2JB/3JsHK\n\
- nX\nhttps://ecal.ai/f/2pR2Kk/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pR2K
- V/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR2Mq/3JsHK\n\n管理我的 ECAL\n
- https://ecal.ai/f/2pR2PX/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270410T020000Z
-DTEND:20270410T043000Z
-SUMMARY:🏀 明尼苏达森林狼 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa884dc5570ad0
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, K
- ARE 11/DAZN-明尼苏达森林狼\, Spectrum SportsNet+\n\n📻 收听
- 直播：SiriusXM\, ESPN LA 710/980 KFWB\, 明尼苏达森林狼 App / i
- Heart Radio \n\n🗣️ 参与话题 #WolvesvLakers\n\n点击观看\nhtt
- ps://ecal.ai/f/2pR33C/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pR34z/3JsHK
- \n\nNBA数据\nhttps://ecal.ai/f/2pR35c/3JsHK\n\nNBA App\nhttps://ecal.a
- i/f/2pR366/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pR36S/3JsHK\n\nFacebo
- ok\nhttps://ecal.ai/f/2pR38X/3JsHK\n\nX\nhttps://ecal.ai/f/2pR39P/3JsHK\
- n\nInstagram\nhttps://ecal.ai/f/2pR3bx/3JsHK\n\nTikTok\nhttps://ecal.ai/
- f/2pR3cv/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR3fG/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270412T003000Z
-DTEND:20270412T030000Z
-SUMMARY:🏀 菲尼克斯太阳 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa884dc5570ad1
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, 3
- TV / AZFS\, Spectrum SportsNet+\, 菲尼克斯太阳+\n\n📻 收听直
- 播：SiriusXM\, ESPN LA 710/980 KFWB\, AZ Sports 98.7 FM / S: KSUN 1400
- AM \n\n🗣️ 参与话题 #SunsvLakers\n\n点击观看\nhttps://ecal.a
- i/f/2pR3gz/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pR3hh/3JsHK\n\nNBA数
- 据\nhttps://ecal.ai/f/2pR3hG/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR3jc
- /3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pR3jN/3JsHK\n\nFacebook\nhttps:
- //ecal.ai/f/2pR3kF/3JsHK\n\nX\nhttps://ecal.ai/f/2pR3lr/3JsHK\n\nInstagr
- am\nhttps://ecal.ai/f/2pR3mk/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR3n6/3
- JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR3rD/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270118T020000Z
-DTEND:20270118T043000Z
-SUMMARY:🏀 密尔沃基雄鹿 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa884dc5570abe
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, M
- Y24\, Spectrum SportsNet+\, 密尔沃基雄鹿+\n\n📻 收听直播：S
- iriusXM\, ESPN LA 710/980 KFWB\, AM 620 WTMJ \n\n🗣️ 参与话题 #B
- ucksvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQV2Z/3JsHK\n\nNBA商店
- \nhttps://ecal.ai/f/2pQV3F/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQV4p/
- 3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQV54/3JsHK\n\nNBA 门票\nhttps://
- ecal.ai/f/2pQV5C/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQV6x/3JsHK\n\nX\
- nhttps://ecal.ai/f/2pQV76/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQV7B/3
- JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQV89/3JsHK\n\n管理我的 ECAL\nhtt
- ps://ecal.ai/f/2pQV9Q/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270124T210000Z
-DTEND:20270124T233000Z
-SUMMARY:🏀 华盛顿奇才 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa884dc5570abf
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, M
- NMT/Monumental+\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, 
- ESPN LA 710/980 KFWB\, 106.7 The Fan/The Team 980 AM/Bloomberg 99.1 \n\n
- 🗣️ 参与话题 #WizardsvLakers\n\n点击观看\nhttps://ecal.ai/f/
- 2pQVTR/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQVVv/3JsHK\n\nNBA数据\n
- https://ecal.ai/f/2pQVWf/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQVX2/3JsH
- K\n\nNBA 门票\nhttps://ecal.ai/f/2pQVXP/3JsHK\n\nFacebook\nhttps://eca
- l.ai/f/2pQVZd/3JsHK\n\nX\nhttps://ecal.ai/f/2pQVZQ/3JsHK\n\nInstagram\nh
- ttps://ecal.ai/f/2pQW1g/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQW2R/3JsHK\
- n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQW4y/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270213T033000Z
-DTEND:20270213T060000Z
-SUMMARY:🏀 丹佛掘金 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa884dc5570ac6
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ESPN\, Spectrum Sports
- Net\, Altitude/Altitude+\, Spectrum SportsNet+\n\n📻 收听直播：Si
- riusXM\, ESPN LA 710/980 KFWB\, Altitude Sports Radio 950 AM \n\n🗣️
-  参与话题 #NuggetsvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQXth/
- 3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQXtP/3JsHK\n\nNBA数据\nhttps:/
- /ecal.ai/f/2pQXvz/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQXwf/3JsHK\n\nNB
- A 门票\nhttps://ecal.ai/f/2pQXx1/3JsHK\n\nFacebook\nhttps://ecal.ai/f/
- 2pQXys/3JsHK\n\nX\nhttps://ecal.ai/f/2pQXzd/3JsHK\n\nInstagram\nhttps://
- ecal.ai/f/2pQXzX/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQXBP/3JsHK\n\n管
- 理我的 ECAL\nhttps://ecal.ai/f/2pQXDW/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270217T030000Z
-DTEND:20270217T053000Z
-SUMMARY:🏀 芝加哥公牛 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa884dc5570ac7
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, C
- HSN/CHSN App\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, ESP
- N LA 710/980 KFWB\, 104.3 The Score \n\n🗣️ 参与话题 #BullsvLake
- rs\n\n点击观看\nhttps://ecal.ai/f/2pQXQS/3JsHK\n\nNBA商店\nhttps:/
- /ecal.ai/f/2pQXRp/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQXRY/3JsHK\n\n
- NBA App\nhttps://ecal.ai/f/2pQXSz/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f
- /2pQXT5/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQXV9/3JsHK\n\nX\nhttps://
- ecal.ai/f/2pQXVG/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQXWg/3JsHK\n\nT
- ikTok\nhttps://ecal.ai/f/2pQXWX/3JsHK\n\n管理我的 ECAL\nhttps://ecal
- .ai/f/2pQXZn/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270313T030000Z
-DTEND:20270313T053000Z
-SUMMARY:🏀 克利夫兰骑士 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21e5
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, D
- AZN-克利夫兰骑士\, Spectrum SportsNet+\n\n📻 收听直播：Siri
- usXM\, ESPN LA 710/980 KFWB\, WTAM 1100 / 100.7 WMMS / S: La Mega 1300 \
- n\n🗣️ 参与话题 #CavsvLakers\n\n点击观看\nhttps://ecal.ai/f/
- 2pQZnD/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQZqx/3JsHK\n\nNBA数据\n
- https://ecal.ai/f/2pQZrk/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQZsc/3JsH
- K\n\nNBA 门票\nhttps://ecal.ai/f/2pQZt8/3JsHK\n\nFacebook\nhttps://eca
- l.ai/f/2pQZvg/3JsHK\n\nX\nhttps://ecal.ai/f/2pQZvT/3JsHK\n\nInstagram\nh
- ttps://ecal.ai/f/2pQZwv/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQZxd/3JsHK\
- n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQZzm/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261230T033000Z
-DTEND:20261230T060000Z
-SUMMARY:🏀 休斯顿火箭 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa884dc5570ab9
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBC\, Peacock\, Spectr
- um SportsNet\, SCHN/SCHN+\, Spectrum SportsNet+\n\n📻 收听直播：S
- iriusXM\, ESPN LA 710/980 KFWB\, 790 AM / 740 AM / 101.7 FM \n\n🗣️ 
- 参与话题 #RocketsvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQSnJ/3
- JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQSp9/3JsHK\n\nNBA数据\nhttps://
- ecal.ai/f/2pQSqC/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQSrj/3JsHK\n\nNBA
-  门票\nhttps://ecal.ai/f/2pQSrW/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2
- pQSsR/3JsHK\n\nX\nhttps://ecal.ai/f/2pQStr/3JsHK\n\nInstagram\nhttps://e
- cal.ai/f/2pQSv9/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQSvT/3JsHK\n\n管
- 理我的 ECAL\nhttps://ecal.ai/f/2pQSyc/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:起亚中心\, 奥兰多\, 佛罗里达州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270303T000000Z
-DTEND:20270303T023000Z
-SUMMARY:🏀 洛杉矶湖人 @ 奥兰多魔术
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21e1
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：MagicTV 27/DAZN-奥兰
- 多魔术\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直
- 播：SiriusXM\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #LakersvM
- agic\n\n点击观看\nhttps://ecal.ai/f/2pQYxg/3JsHK\n\nNBA商店\nhttps
- ://ecal.ai/f/2pQYxX/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQYyM/3JsHK\n
- \nNBA App\nhttps://ecal.ai/f/2pQYzw/3JsHK\n\nNBA 门票\nhttps://ecal.ai
- /f/2pQYBr/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQYCB/3JsHK\n\nX\nhttps:
- //ecal.ai/f/2pQYD1/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQYDy/3JsHK\n\
- nTikTok\nhttps://ecal.ai/f/2pQYFd/3JsHK\n\n管理我的 ECAL\nhttps://ec
- al.ai/f/2pQYHf/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270127T040000Z
@@ -1751,29 +530,29 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:黄金一号中心\, 萨克拉门托\, 加利福尼亚州
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:盖恩布里奇球馆\, 印第安纳波利斯\, 印第安纳州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270120T030000Z
-DTEND:20270120T053000Z
-SUMMARY:🏀 洛杉矶湖人 @ 萨克拉门托国王
+DTSTART:20270129T000000Z
+DTEND:20270129T023000Z
+SUMMARY:🏀 洛杉矶湖人 @ 印第安纳步行者
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7e30cd54aa8848ac4b21da
+UID:6a7e30cd54aa884dc5570ac1
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBCSCA/PCK-萨克拉
- 门托国王\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听
- 直播：SiriusXM\, 萨克拉门托国王 Radio\, ESPN LA 710/980 KFWB \
- n\n🗣️ 参与话题 #LakersvKings\n\n点击观看\nhttps://ecal.ai/f
- /2pQVmv/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQVn7/3JsHK\n\nNBA数据\
- nhttps://ecal.ai/f/2pQVnG/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQVp7/3Js
- HK\n\nNBA 门票\nhttps://ecal.ai/f/2pQVpB/3JsHK\n\nFacebook\nhttps://ec
- al.ai/f/2pQVqw/3JsHK\n\nX\nhttps://ecal.ai/f/2pQVrg/3JsHK\n\nInstagram\n
- https://ecal.ai/f/2pQVrQ/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQVsn/3JsHK
- \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQVvl/3JsHK\n\n
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：WXIN FOX 59/DAZN-印
+ 第安纳步行者\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 
+ 收听直播：SiriusXM\, 93.5/107.5 The Fan\, ESPN LA 710/980 KFWB \n\n
+ 🗣️ 参与话题 #LakersvPacers\n\n点击观看\nhttps://ecal.ai/f/2
+ pQWfp/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQWfS/3JsHK\n\nNBA数据\nh
+ ttps://ecal.ai/f/2pQWgC/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQWhh/3JsHK
+ \n\nNBA 门票\nhttps://ecal.ai/f/2pQWhN/3JsHK\n\nFacebook\nhttps://ecal
+ .ai/f/2pQWjy/3JsHK\n\nX\nhttps://ecal.ai/f/2pQWkf/3JsHK\n\nInstagram\nht
+ tps://ecal.ai/f/2pQWkS/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQWlp/3JsHK\n
+ \n管理我的 ECAL\nhttps://ecal.ai/f/2pQWn8/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -1786,28 +565,29 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:大通中心\, 旧金山\, 加利福尼亚州
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:光谱中心\, 夏洛特\, 北卡罗来纳州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270122T030000Z
-DTEND:20270122T053000Z
-SUMMARY:🏀 洛杉矶湖人 @ 金州勇士
+DTSTART:20270201T000000Z
+DTEND:20270201T023000Z
+SUMMARY:🏀 洛杉矶湖人 @ 夏洛特黄蜂
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7e30cd54aa8848ac4b21db
+UID:6a7e30cd54aa884dc5570ac3
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Prime Video\n\n📻 
- 收听直播：SiriusXM\, 95.7 The Game\, ESPN LA 710/980 KFWB \n\n🗣
- ️ 参与话题 #LakersvWarriors\n\n点击观看\nhttps://ecal.ai/f/2pQ
- VwD/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQVxg/3JsHK\n\nNBA数据\nhtt
- ps://ecal.ai/f/2pQVy1/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQVyw/3JsHK\n
- \nNBA 门票\nhttps://ecal.ai/f/2pQVzg/3JsHK\n\nFacebook\nhttps://ecal.a
- i/f/2pQVBY/3JsHK\n\nX\nhttps://ecal.ai/f/2pQVCs/3JsHK\n\nInstagram\nhttp
- s://ecal.ai/f/2pQVD6/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQVDS/3JsHK\n\n
- 管理我的 ECAL\nhttps://ecal.ai/f/2pQVHb/3JsHK\n\n
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：DAZN-夏洛特黄蜂\,
+  Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusX
+ M\, WFNZ 92.7 FM\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #Lakers
+ vHornets\n\n点击观看\nhttps://ecal.ai/f/2pQWz3/3JsHK\n\nNBA商店\nh
+ ttps://ecal.ai/f/2pQWzD/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQWBN/3Js
+ HK\n\nNBA App\nhttps://ecal.ai/f/2pQWCc/3JsHK\n\nNBA 门票\nhttps://eca
+ l.ai/f/2pQWCZ/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQWDR/3JsHK\n\nX\nht
+ tps://ecal.ai/f/2pQWFl/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQWG5/3JsH
+ K\n\nTikTok\nhttps://ecal.ai/f/2pQWGG/3JsHK\n\n管理我的 ECAL\nhttps:
+ //ecal.ai/f/2pQWJZ/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -1820,29 +600,29 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:麦迪逊广场花园\, 纽约\, 纽约州
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:巴克莱中心\, 布鲁克林\, 纽约州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270131T013000Z
-DTEND:20270131T040000Z
-SUMMARY:🏀 洛杉矶湖人 @ 纽约尼克斯
+DTSTART:20270205T003000Z
+DTEND:20270205T030000Z
+SUMMARY:🏀 洛杉矶湖人 @ 布鲁克林篮网
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7e30cd54aa884dc5570ac2
+UID:6a7e30ce54aa8848ac4b21dd
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 AWS NBA Rivals Week  \n\n▶️ 观看直播：A
- BC\n\n📻 收听直播：ESPN Radio\, SiriusXM\, 880 ESPN New York\, ES
- PN LA 710/980 KFWB \n\n🗣️ 参与话题 #LakersvKnicks\n\n点击观
- 看\nhttps://ecal.ai/f/2pQWp7/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQW
- pQ/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQWqm/3JsHK\n\nNBA App\nhttps:
- //ecal.ai/f/2pQWqV/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQWrg/3JsHK\n
- \nFacebook\nhttps://ecal.ai/f/2pQWsm/3JsHK\n\nX\nhttps://ecal.ai/f/2pQWt
- 5/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQWtR/3JsHK\n\nTikTok\nhttps://
- ecal.ai/f/2pQWvw/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQWxM/3J
- sHK\n\n
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：YES / DAZN\, Spectrum 
+ SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, 101.9 
+ FM / 660 AM\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #LakersvNets
+ \n\n点击观看\nhttps://ecal.ai/f/2pQWXx/3JsHK\n\nNBA商店\nhttps://e
+ cal.ai/f/2pQWYg/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQWYQ/3JsHK\n\nNB
+ A App\nhttps://ecal.ai/f/2pQWZr/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2
+ pQWZY/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQX2b/3JsHK\n\nX\nhttps://ec
+ al.ai/f/2pQX2W/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQX3H/3JsHK\n\nTik
+ Tok\nhttps://ecal.ai/f/2pQX4k/3JsHK\n\n管理我的 ECAL\nhttps://ecal.a
+ i/f/2pQX6s/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -1855,8 +635,8 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Mortgage Matchup Center\, 菲尼克斯\, 亚利桑那州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270209T023000Z
@@ -1890,29 +670,29 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:摩达中心\, 波特兰\, 俄勒冈州
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270317T020000Z
-DTEND:20270317T043000Z
-SUMMARY:🏀 洛杉矶湖人 @ 波特兰开拓者
+DTSTART:20270211T030000Z
+DTEND:20270211T053000Z
+SUMMARY:🏀 洛杉矶快船 @ 洛杉矶湖人
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21e6
+UID:6a7e30ce54aa8848ac4b21df
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：KUNP\, Spectrum Sports
- Net\, BlazerVision\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM
- \, Rip City Radio 620\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #L
- akersvBlazers\n\n点击观看\nhttps://ecal.ai/f/2pQZBN/3JsHK\n\nNBA商
- 店\nhttps://ecal.ai/f/2pQZCy/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQZ
- Dt/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQZF9/3JsHK\n\nNBA 门票\nhttps
- ://ecal.ai/f/2pQZFR/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQZHj/3JsHK\n\
- nX\nhttps://ecal.ai/f/2pQZJ7/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQZJ
- N/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQZKy/3JsHK\n\n管理我的 ECAL\n
- https://ecal.ai/f/2pQZMF/3JsHK\n\n
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ESPN\, Spectrum Sports
+ Net\, KTLA\, Spectrum SportsNet+\, ClipperVision\n\n📻 收听直播：
+ SiriusXM\, ESPN LA 710/980 KFWB\, AM 570 LA Sports / 1330 AM (S) \n\n
+ 🗣️ 参与话题 #ClippersvLakers\n\n点击观看\nhttps://ecal.ai/f
+ /2pQXFM/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQXGt/3JsHK\n\nNBA数据\
+ nhttps://ecal.ai/f/2pQXHj/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQXHJ/3Js
+ HK\n\nNBA 门票\nhttps://ecal.ai/f/2pQXJs/3JsHK\n\nFacebook\nhttps://ec
+ al.ai/f/2pQXKr/3JsHK\n\nX\nhttps://ecal.ai/f/2pQXLd/3JsHK\n\nInstagram\n
+ https://ecal.ai/f/2pQXLV/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQXMB/3JsHK
+ \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQXPW/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -1925,8 +705,392 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270213T033000Z
+DTEND:20270213T060000Z
+SUMMARY:🏀 丹佛掘金 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa884dc5570ac6
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ESPN\, Spectrum Sports
+ Net\, Altitude/Altitude+\, Spectrum SportsNet+\n\n📻 收听直播：Si
+ riusXM\, ESPN LA 710/980 KFWB\, Altitude Sports Radio 950 AM \n\n🗣️
+  参与话题 #NuggetsvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQXth/
+ 3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQXtP/3JsHK\n\nNBA数据\nhttps:/
+ /ecal.ai/f/2pQXvz/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQXwf/3JsHK\n\nNB
+ A 门票\nhttps://ecal.ai/f/2pQXx1/3JsHK\n\nFacebook\nhttps://ecal.ai/f/
+ 2pQXys/3JsHK\n\nX\nhttps://ecal.ai/f/2pQXzd/3JsHK\n\nInstagram\nhttps://
+ ecal.ai/f/2pQXzX/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQXBP/3JsHK\n\n管
+ 理我的 ECAL\nhttps://ecal.ai/f/2pQXDW/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270217T030000Z
+DTEND:20270217T053000Z
+SUMMARY:🏀 芝加哥公牛 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa884dc5570ac7
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, C
+ HSN/CHSN App\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, ESP
+ N LA 710/980 KFWB\, 104.3 The Score \n\n🗣️ 参与话题 #BullsvLake
+ rs\n\n点击观看\nhttps://ecal.ai/f/2pQXQS/3JsHK\n\nNBA商店\nhttps:/
+ /ecal.ai/f/2pQXRp/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQXRY/3JsHK\n\n
+ NBA App\nhttps://ecal.ai/f/2pQXSz/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f
+ /2pQXT5/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQXV9/3JsHK\n\nX\nhttps://
+ ecal.ai/f/2pQXVG/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQXWg/3JsHK\n\nT
+ ikTok\nhttps://ecal.ai/f/2pQXWX/3JsHK\n\n管理我的 ECAL\nhttps://ecal
+ .ai/f/2pQXZn/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270219T030000Z
+DTEND:20270219T053000Z
+SUMMARY:🏀 休斯顿火箭 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa884dc5570ac8
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Prime Video\, Spectrum
+  SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, ESPN 
+ LA 710/980 KFWB\, 790 AM / 740 AM / 101.7 FM \n\n🗣️ 参与话题 #R
+ ocketsvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQY1g/3JsHK\n\nNBA商
+ 店\nhttps://ecal.ai/f/2pQY1Q/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQY
+ 2p/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQY3b/3JsHK\n\nNBA 门票\nhttps
+ ://ecal.ai/f/2pQY3H/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQY4B/3JsHK\n\
+ nX\nhttps://ecal.ai/f/2pQY56/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQY5
+ N/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQY6t/3JsHK\n\n管理我的 ECAL\n
+ https://ecal.ai/f/2pQY8J/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:波尔球馆\, 丹佛\, 科罗拉多州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270227T030000Z
+DTEND:20270227T053000Z
+SUMMARY:🏀 洛杉矶湖人 @ 丹佛掘金
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa8848ac4b21e0
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ESPN\, Altitude/Altitu
+ de+\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：Si
+ riusXM\, Altitude Sports Radio 92.5 FM\, ESPN LA 710/980 KFWB \n\n🗣
+ ️ 参与话题 #LakersvNuggets\n\n点击观看\nhttps://ecal.ai/f/2pQY
+ 9G/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQY9W/3JsHK\n\nNBA数据\nhttp
+ s://ecal.ai/f/2pQYbs/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQYcd/3JsHK\n\
+ nNBA 门票\nhttps://ecal.ai/f/2pQYcP/3JsHK\n\nFacebook\nhttps://ecal.ai
+ /f/2pQYdP/3JsHK\n\nX\nhttps://ecal.ai/f/2pQYft/3JsHK\n\nInstagram\nhttps
+ ://ecal.ai/f/2pQYgb/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQYgN/3JsHK\n\n
+ 管理我的 ECAL\nhttps://ecal.ai/f/2pQYjM/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:起亚中心\, 奥兰多\, 佛罗里达州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270303T000000Z
+DTEND:20270303T023000Z
+SUMMARY:🏀 洛杉矶湖人 @ 奥兰多魔术
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa8848ac4b21e1
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：MagicTV 27/DAZN-奥兰
+ 多魔术\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直
+ 播：SiriusXM\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #LakersvM
+ agic\n\n点击观看\nhttps://ecal.ai/f/2pQYxg/3JsHK\n\nNBA商店\nhttps
+ ://ecal.ai/f/2pQYxX/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQYyM/3JsHK\n
+ \nNBA App\nhttps://ecal.ai/f/2pQYzw/3JsHK\n\nNBA 门票\nhttps://ecal.ai
+ /f/2pQYBr/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQYCB/3JsHK\n\nX\nhttps:
+ //ecal.ai/f/2pQYD1/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQYDy/3JsHK\n\
+ nTikTok\nhttps://ecal.ai/f/2pQYFd/3JsHK\n\n管理我的 ECAL\nhttps://ec
+ al.ai/f/2pQYHf/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270312T030000Z
+DTEND:20270312T053000Z
+SUMMARY:🏀 纽约尼克斯 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa884dc5570aca
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Prime Video\, MSG / DA
+ ZN\n\n📻 收听直播：SiriusXM\, ESPN LA 710/980 KFWB\, 880 ESPN New
+  York \n\n🗣️ 参与话题 #KnicksvLakers\n\n点击观看\nhttps://e
+ cal.ai/f/2pQZdM/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQZfh/3JsHK\n\nNB
+ A数据\nhttps://ecal.ai/f/2pQZfL/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2p
+ QZgm/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQZhb/3JsHK\n\nFacebook\nht
+ tps://ecal.ai/f/2pQZj1/3JsHK\n\nX\nhttps://ecal.ai/f/2pQZjs/3JsHK\n\nIns
+ tagram\nhttps://ecal.ai/f/2pQZk7/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQZ
+ kY/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQZmR/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270315T020000Z
+DTEND:20270315T043000Z
+SUMMARY:🏀 金州勇士 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa884dc5570acb
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBC\, Peacock\, Telemu
+ ndo\n\n📻 收听直播：SiriusXM\, ESPN LA 710/980 KFWB\, 95.7 The Ga
+ me \n\n🗣️ 参与话题 #WarriorsvLakers\n\n点击观看\nhttps://ec
+ al.ai/f/2pQZNR/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQZPt/3JsHK\n\nNBA
+ 数据\nhttps://ecal.ai/f/2pQZQ6/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQ
+ ZQM/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQZRp/3JsHK\n\nFacebook\nhtt
+ ps://ecal.ai/f/2pQZSw/3JsHK\n\nX\nhttps://ecal.ai/f/2pQZSV/3JsHK\n\nInst
+ agram\nhttps://ecal.ai/f/2pQZTv/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQZV
+ f/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQZXp/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:卡西亚中心\, 迈阿密\, 佛罗里达州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270324T000000Z
+DTEND:20270324T023000Z
+SUMMARY:🏀 洛杉矶湖人 @ 迈阿密热火
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa884dc5570acd
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBC\, Peacock\, WPLG L
+ ocal 10/Local10+ Platinum\, Spectrum SportsNet\, Spectrum SportsNet+\n\n
+ 📻 收听直播：ESPN Radio\, SiriusXM\, FM 104.3 WQAM / S: WAQI 710\
+ , ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #LakersvHeat\n\n点击
+ 观看\nhttps://ecal.ai/f/2pR1wk/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2
+ pR1x8/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pR1xK/3JsHK\n\nNBA App\nhtt
+ ps://ecal.ai/f/2pR1yx/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pR1zh/3JsH
+ K\n\nFacebook\nhttps://ecal.ai/f/2pR1BC/3JsHK\n\nX\nhttps://ecal.ai/f/2p
+ R1Cg/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pR1CW/3JsHK\n\nTikTok\nhttps
+ ://ecal.ai/f/2pR1DK/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR1H3
+ /3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Rocket Arena\, 克利夫兰\, 俄亥俄州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270325T230000Z
+DTEND:20270326T013000Z
+SUMMARY:🏀 洛杉矶湖人 @ 克利夫兰骑士
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa884dc5570ace
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：DAZN-克利夫兰骑
+ 士\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：Si
+ riusXM\, WTAM 1100 / 100.7 WMMS / S: La Mega 1300\, ESPN LA 710/980 KFWB
+  \n\n🗣️ 参与话题 #LakersvCavs\n\n点击观看\nhttps://ecal.ai/
+ f/2pR1Rh/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pR1S2/3JsHK\n\nNBA数据
+ \nhttps://ecal.ai/f/2pR1SG/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR1Th/3J
+ sHK\n\nNBA 门票\nhttps://ecal.ai/f/2pR1TQ/3JsHK\n\nFacebook\nhttps://e
+ cal.ai/f/2pR1Vv/3JsHK\n\nX\nhttps://ecal.ai/f/2pR1W8/3JsHK\n\nInstagram\
+ nhttps://ecal.ai/f/2pR1WY/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR1XG/3JsH
+ K\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR21c/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:丰田中心\, 休斯顿\, 德克萨斯州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270328T190000Z
+DTEND:20270328T213000Z
+SUMMARY:🏀 洛杉矶湖人 @ 休斯顿火箭
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa884dc5570acf
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ESPN\, SCHN/SCHN+\, Sp
+ ectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\,
+  790 AM / 740 AM / 101.7 FM\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话
+ 题 #LakersvRockets\n\n点击观看\nhttps://ecal.ai/f/2pR22q/3JsHK\n\nN
+ BA商店\nhttps://ecal.ai/f/2pR24d/3JsHK\n\nNBA数据\nhttps://ecal.ai/f
+ /2pR24R/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR25y/3JsHK\n\nNBA 门票\n
+ https://ecal.ai/f/2pR266/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pR278/3Js
+ HK\n\nX\nhttps://ecal.ai/f/2pR27S/3JsHK\n\nInstagram\nhttps://ecal.ai/f/
+ 2pR28H/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR29X/3JsHK\n\n管理我的 E
+ CAL\nhttps://ecal.ai/f/2pR2cN/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:联邦快递球馆\, 孟菲斯\, 田纳西州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270331T000000Z
+DTEND:20270331T023000Z
+SUMMARY:🏀 洛杉矶湖人 @ 孟菲斯灰熊
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa8848ac4b21e9
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：DAZN-孟菲斯灰熊\,
+  Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusX
+ M\, ESPN 92.9FM/680AM\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #L
+ akersvGrizzlies\n\n点击观看\nhttps://ecal.ai/f/2pR1HR/3JsHK\n\nNBA
+ 商店\nhttps://ecal.ai/f/2pR1Js/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2
+ pR1K8/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR1Kt/3JsHK\n\nNBA 门票\nht
+ tps://ecal.ai/f/2pR1Ld/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pR1M7/3JsHK
+ \n\nX\nhttps://ecal.ai/f/2pR1My/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2p
+ R1Nm/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR1NN/3JsHK\n\n管理我的 ECA
+ L\nhttps://ecal.ai/f/2pR1Qx/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Paycom中心\, 俄克拉荷马城\, 俄克拉荷马州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270402T013000Z
@@ -1960,8 +1124,42 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270405T020000Z
+DTEND:20270405T043000Z
+SUMMARY:🏀 圣安东尼奥马刺 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa8848ac4b21eb
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBC\, Peacock\, Telemu
+ ndo\n\n📻 收听直播：SiriusXM\, ESPN LA 710/980 KFWB\, WOAI/KXTN \
+ n\n🗣️ 参与话题 #SpursvLakers\n\n点击观看\nhttps://ecal.ai/f
+ /2pR2qF/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pR2rf/3JsHK\n\nNBA数据\
+ nhttps://ecal.ai/f/2pR2s4/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR2sT/3Js
+ HK\n\nNBA 门票\nhttps://ecal.ai/f/2pR2tK/3JsHK\n\nFacebook\nhttps://ec
+ al.ai/f/2pR2vL/3JsHK\n\nX\nhttps://ecal.ai/f/2pR2xC/3JsHK\n\nInstagram\n
+ https://ecal.ai/f/2pR2yy/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR2zp/3JsHK
+ \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR2CR/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270408T020000Z
@@ -1995,29 +1193,98 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:美国航空中心\, 达拉斯\, 德克萨斯州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261124T030000Z
-DTEND:20261124T053000Z
-SUMMARY:🏀 犹他爵士 @ 洛杉矶湖人
+DTSTART:20270228T203000Z
+DTEND:20270228T230000Z
+SUMMARY:🏀 洛杉矶湖人 @ 达拉斯独行侠
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7e30cd54aa884dc5570ab2
+UID:6a7e30ce54aa884dc5570ac9
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ABC\n\n📻 收听直
+ 播：ESPN Radio\, SiriusXM\, 105.3 The Fan / S: KFZO-FM\, ESPN LA 710/9
+ 80 KFWB \n\n🗣️ 参与话题 #LakersvMavs\n\n点击观看\nhttps://e
+ cal.ai/f/2pQYkB/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQYlg/3JsHK\n\nNB
+ A数据\nhttps://ecal.ai/f/2pQYmg/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2p
+ QYmS/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQYnz/3JsHK\n\nFacebook\nht
+ tps://ecal.ai/f/2pQYqy/3JsHK\n\nX\nhttps://ecal.ai/f/2pQYrp/3JsHK\n\nIns
+ tagram\nhttps://ecal.ai/f/2pQYs6/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQY
+ sP/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQYvZ/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Intuit Dome球馆\, Inglewood\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270112T033000Z
+DTEND:20270112T060000Z
+SUMMARY:🏀 洛杉矶湖人 @ 洛杉矶快船
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa8848ac4b21d8
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ClipperVision\, Spectr
+ um SportsNet\, ClipperVision\, Spectrum SportsNet+\n\n📻 收听直播
+ ：SiriusXM\, AM 570 LA Sports / 1330 AM (S)\, ESPN LA 710/980 KFWB \n\n
+ 🗣️ 参与话题 #LakersvClippers\n\n点击观看\nhttps://ecal.ai/f
+ /2pQTG3/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQTGR/3JsHK\n\nNBA数据\
+ nhttps://ecal.ai/f/2pQTHp/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQTJ3/3Js
+ HK\n\nNBA 门票\nhttps://ecal.ai/f/2pQTJN/3JsHK\n\nFacebook\nhttps://ec
+ al.ai/f/2pQTL1/3JsHK\n\nX\nhttps://ecal.ai/f/2pQTLL/3JsHK\n\nInstagram\n
+ https://ecal.ai/f/2pQTMr/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQTNd/3JsHK
+ \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQTQy/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270115T030000Z
+DTEND:20270115T053000Z
+SUMMARY:🏀 奥兰多魔术 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa8848ac4b21d9
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBA TV\, Spectrum Spor
- tsNet\, KJZZ\, Spectrum SportsNet+\, 犹他爵士+\n\n📻 收听直播
- ：SiriusXM\, ESPN LA 710/980 KFWB\, KSL 97.5 FM / S: KTUB \n\n🗣️ 
- 参与话题 #JazzvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQQpW/3JsH
- K\n\nNBA商店\nhttps://ecal.ai/f/2pQQqJ/3JsHK\n\nNBA数据\nhttps://eca
- l.ai/f/2pQQrm/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQQs4/3JsHK\n\nNBA 
- 门票\nhttps://ecal.ai/f/2pQQt3/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2p
- QQtS/3JsHK\n\nX\nhttps://ecal.ai/f/2pQQvx/3JsHK\n\nInstagram\nhttps://ec
- al.ai/f/2pQQwq/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQQwZ/3JsHK\n\n管理
- 我的 ECAL\nhttps://ecal.ai/f/2pQQyM/3JsHK\n\n
+ tsNet\, MagicTV 27/DAZN-奥兰多魔术\, Spectrum SportsNet+\n\n📻 
+ 收听直播：SiriusXM\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 
+ #MagicvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQVbR/3JsHK\n\nNBA商
+ 店\nhttps://ecal.ai/f/2pQVcB/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQV
+ d9/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQVdQ/3JsHK\n\nNBA 门票\nhttps
+ ://ecal.ai/f/2pQVfv/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQVgN/3JsHK\n\
+ nX\nhttps://ecal.ai/f/2pQVhn/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQVh
+ V/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQVjz/3JsHK\n\n管理我的 ECAL\n
+ https://ecal.ai/f/2pQVlz/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -2030,29 +1297,29 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:标靶中心\, 明尼阿波利斯\, 明尼苏达州
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:黄金一号中心\, 萨克拉门托\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261219T010000Z
-DTEND:20261219T033000Z
-SUMMARY:🏀 洛杉矶湖人 @ 明尼苏达森林狼
+DTSTART:20270120T030000Z
+DTEND:20270120T053000Z
+SUMMARY:🏀 洛杉矶湖人 @ 萨克拉门托国王
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7e30cd54aa8848aa150b0d
+UID:6a7e30cd54aa8848ac4b21da
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：KARE 11/DAZN-明尼苏
- 达森林狼\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听
- 直播：SiriusXM\, 830 WCCO\, ESPN LA 710/980 KFWB \n\n🗣️ 参与
- 话题 #LakersvWolves\n\n点击观看\nhttps://ecal.ai/f/2pQRtW/3JsHK\n\
- nNBA商店\nhttps://ecal.ai/f/2pQRvs/3JsHK\n\nNBA数据\nhttps://ecal.ai
- /f/2pQRvX/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQRwy/3JsHK\n\nNBA 门票
- \nhttps://ecal.ai/f/2pQRxj/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQRyg/3
- JsHK\n\nX\nhttps://ecal.ai/f/2pQRz4/3JsHK\n\nInstagram\nhttps://ecal.ai/
- f/2pQRBp/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQRCB/3JsHK\n\n管理我的
-  ECAL\nhttps://ecal.ai/f/2pQRFB/3JsHK\n\n
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBCSCA/PCK-萨克拉
+ 门托国王\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 收听
+ 直播：SiriusXM\, 萨克拉门托国王 Radio\, ESPN LA 710/980 KFWB \
+ n\n🗣️ 参与话题 #LakersvKings\n\n点击观看\nhttps://ecal.ai/f
+ /2pQVmv/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQVn7/3JsHK\n\nNBA数据\
+ nhttps://ecal.ai/f/2pQVnG/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQVp7/3Js
+ HK\n\nNBA 门票\nhttps://ecal.ai/f/2pQVpB/3JsHK\n\nFacebook\nhttps://ec
+ al.ai/f/2pQVqw/3JsHK\n\nX\nhttps://ecal.ai/f/2pQVrg/3JsHK\n\nInstagram\n
+ https://ecal.ai/f/2pQVrQ/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQVsn/3JsHK
+ \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQVvl/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -2065,29 +1332,131 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270322T020000Z
+DTEND:20270322T043000Z
+SUMMARY:🏀 达拉斯独行侠 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa8848ac4b21e8
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBC\, Peacock\n\n📻 
+ 收听直播：SiriusXM\, ESPN LA 710/980 KFWB\, 105.3 The Fan / S: KFZO
+ -FM \n\n🗣️ 参与话题 #MavsvLakers\n\n点击观看\nhttps://ecal.
+ ai/f/2pR1k5/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pR1kP/3JsHK\n\nNBA数
+ 据\nhttps://ecal.ai/f/2pR1lv/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR1lY
+ /3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pR1mz/3JsHK\n\nFacebook\nhttps:
+ //ecal.ai/f/2pR1nT/3JsHK\n\nX\nhttps://ecal.ai/f/2pR1pB/3JsHK\n\nInstagr
+ am\nhttps://ecal.ai/f/2pR1qk/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR1r1/3
+ JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR1tj/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:弗罗斯特银行中心\, 圣安东尼奥\, 德克萨斯州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270207T013000Z
+DTEND:20270207T040000Z
+SUMMARY:🏀 洛杉矶湖人 @ 圣安东尼奥马刺
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa8848ac4b21de
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ABC\n\n📻 收听直
+ 播：ESPN Radio\, SiriusXM\, WOAI/KXTN\, ESPN LA 710/980 KFWB \n\n🗣
+ ️ 参与话题 #LakersvSpurs\n\n点击观看\nhttps://ecal.ai/f/2pQX7F
+ /3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQX8h/3JsHK\n\nNBA数据\nhttps:
+ //ecal.ai/f/2pQX9c/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQX9Z/3JsHK\n\nN
+ BA 门票\nhttps://ecal.ai/f/2pQXbz/3JsHK\n\nFacebook\nhttps://ecal.ai/f
+ /2pQXcv/3JsHK\n\nX\nhttps://ecal.ai/f/2pQXdv/3JsHK\n\nInstagram\nhttps:/
+ /ecal.ai/f/2pQXf8/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQXfC/3JsHK\n\n管
+ 理我的 ECAL\nhttps://ecal.ai/f/2pQXhB/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:丰业银行球馆\, 多伦多\, 安大略省
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270104T000000Z
+DTEND:20270104T023000Z
+SUMMARY:🏀 洛杉矶湖人 @ 多伦多猛龙
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa884dc5570abb
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, S
+ pectrum SportsNet+\n\n📻 收听直播：SiriusXM\, ESPN LA 710/980 KFW
+ B \n\n🗣️ 参与话题 #LakersvRaptors\n\n点击观看\nhttps://ecal
+ .ai/f/2pQSZ4/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQSZF/3JsHK\n\nNBA
+ 数据\nhttps://ecal.ai/f/2pQT1q/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQ
+ T22/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQT2D/3JsHK\n\nFacebook\nhtt
+ ps://ecal.ai/f/2pQT3y/3JsHK\n\nX\nhttps://ecal.ai/f/2pQT4j/3JsHK\n\nInst
+ agram\nhttps://ecal.ai/f/2pQT53/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQT5
+ R/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQT7Z/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:摩达中心\, 波特兰\, 俄勒冈州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270114T030000Z
-DTEND:20270114T053000Z
+DTSTART:20270317T020000Z
+DTEND:20270317T043000Z
 SUMMARY:🏀 洛杉矶湖人 @ 波特兰开拓者
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7e30cd54aa884dc5570abd
+UID:6a7e30ce54aa8848ac4b21e6
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：KUNP\, Spectrum Sports
  Net\, BlazerVision\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM
  \, Rip City Radio 620\, ESPN LA 710/980 KFWB \n\n🗣️ 参与话题 #L
- akersvBlazers\n\n点击观看\nhttps://ecal.ai/f/2pQTRM/3JsHK\n\nNBA商
- 店\nhttps://ecal.ai/f/2pQTSt/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQT
- Tm/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQTV9/3JsHK\n\nNBA 门票\nhttps
- ://ecal.ai/f/2pQTVP/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQTWJ/3JsHK\n\
- nX\nhttps://ecal.ai/f/2pQTXs/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQTY
- f/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQTZ3/3JsHK\n\n管理我的 ECAL\n
- https://ecal.ai/f/2pQV2c/3JsHK\n\n
+ akersvBlazers\n\n点击观看\nhttps://ecal.ai/f/2pQZBN/3JsHK\n\nNBA商
+ 店\nhttps://ecal.ai/f/2pQZCy/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQZ
+ Dt/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQZF9/3JsHK\n\nNBA 门票\nhttps
+ ://ecal.ai/f/2pQZFR/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQZHj/3JsHK\n\
+ nX\nhttps://ecal.ai/f/2pQZJ7/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQZJ
+ N/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQZKy/3JsHK\n\n管理我的 ECAL\n
+ https://ecal.ai/f/2pQZMF/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -2100,28 +1469,29 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270405T020000Z
-DTEND:20270405T043000Z
-SUMMARY:🏀 圣安东尼奥马刺 @ 洛杉矶湖人
+DTSTART:20270412T003000Z
+DTEND:20270412T030000Z
+SUMMARY:🏀 菲尼克斯太阳 @ 洛杉矶湖人
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21eb
+UID:6a7e30ce54aa884dc5570ad1
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBC\, Peacock\, Telemu
- ndo\n\n📻 收听直播：SiriusXM\, ESPN LA 710/980 KFWB\, WOAI/KXTN \
- n\n🗣️ 参与话题 #SpursvLakers\n\n点击观看\nhttps://ecal.ai/f
- /2pR2qF/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pR2rf/3JsHK\n\nNBA数据\
- nhttps://ecal.ai/f/2pR2s4/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR2sT/3Js
- HK\n\nNBA 门票\nhttps://ecal.ai/f/2pR2tK/3JsHK\n\nFacebook\nhttps://ec
- al.ai/f/2pR2vL/3JsHK\n\nX\nhttps://ecal.ai/f/2pR2xC/3JsHK\n\nInstagram\n
- https://ecal.ai/f/2pR2yy/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR2zp/3JsHK
- \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR2CR/3JsHK\n\n
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, 3
+ TV / AZFS\, Spectrum SportsNet+\, 菲尼克斯太阳+\n\n📻 收听直
+ 播：SiriusXM\, ESPN LA 710/980 KFWB\, AZ Sports 98.7 FM / S: KSUN 1400
+ AM \n\n🗣️ 参与话题 #SunsvLakers\n\n点击观看\nhttps://ecal.a
+ i/f/2pR3gz/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pR3hh/3JsHK\n\nNBA数
+ 据\nhttps://ecal.ai/f/2pR3hG/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR3jc
+ /3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pR3jN/3JsHK\n\nFacebook\nhttps:
+ //ecal.ai/f/2pR3kF/3JsHK\n\nX\nhttps://ecal.ai/f/2pR3lr/3JsHK\n\nInstagr
+ am\nhttps://ecal.ai/f/2pR3mk/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR3n6/3
+ JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR3rD/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -2134,8 +1504,216 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:冰沙王中心\, 新奥尔良\, 路易斯安那州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20261203T010000Z
+DTEND:20261203T033000Z
+SUMMARY:🏀 洛杉矶湖人 @ 新奥尔良鹈鹕
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa8848aa150b0c
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：GCSEN / WVUE\, Spectru
+ m SportsNet\, 新奥尔良鹈鹕+\, Spectrum SportsNet+\n\n📻 收听
+ 直播：SiriusXM\, WWL 870 AM / 105.3 FM\, ESPN LA 710/980 KFWB \n\n
+ 🗣️ 参与话题 #LakersvPelicans\n\n点击观看\nhttps://ecal.ai/f
+ /2pQQXV/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQQYy/3JsHK\n\nNBA数据\
+ nhttps://ecal.ai/f/2pQQZd/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQQZM/3Js
+ HK\n\nNBA 门票\nhttps://ecal.ai/f/2pQR1x/3JsHK\n\nFacebook\nhttps://ec
+ al.ai/f/2pQR2G/3JsHK\n\nX\nhttps://ecal.ai/f/2pQR3g/3JsHK\n\nInstagram\n
+ https://ecal.ai/f/2pQR47/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQR4G/3JsHK
+ \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQR6P/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20261225T220000Z
+DTEND:20261226T003000Z
+SUMMARY:🏀 费城76人 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7b0fea54aa884cc83e45ea
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ABC\, ESPN\n\n📻 收
+ 听直播：SiriusXM\, ESPN LA 710/980 KFWB\, 97.5 The Fanatic \n\n🗣
+ ️ 参与话题 #SixersvLakers\n\n点击观看\nhttps://ecal.ai/f/2nrn4
+ t/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2nrn4J/3JsHK\n\nNBA数据\nhttps
+ ://ecal.ai/f/2nrn51/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2nrn5h/3JsHK\n\n
+ NBA 门票\nhttps://ecal.ai/f/2nrn5z/3JsHK\n\nFacebook\nhttps://ecal.ai/
+ f/2nrn68/3JsHK\n\nX\nhttps://ecal.ai/f/2nrn6r/3JsHK\n\nInstagram\nhttps:
+ //ecal.ai/f/2nrn6H/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2nrn6V/3JsHK\n\n
+ 管理我的 ECAL\nhttps://ecal.ai/f/2nrn7N/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20261230T033000Z
+DTEND:20261230T060000Z
+SUMMARY:🏀 休斯顿火箭 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa884dc5570ab9
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBC\, Peacock\, Spectr
+ um SportsNet\, SCHN/SCHN+\, Spectrum SportsNet+\n\n📻 收听直播：S
+ iriusXM\, ESPN LA 710/980 KFWB\, 790 AM / 740 AM / 101.7 FM \n\n🗣️ 
+ 参与话题 #RocketsvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQSnJ/3
+ JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQSp9/3JsHK\n\nNBA数据\nhttps://
+ ecal.ai/f/2pQSqC/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQSrj/3JsHK\n\nNBA
+  门票\nhttps://ecal.ai/f/2pQSrW/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2
+ pQSsR/3JsHK\n\nX\nhttps://ecal.ai/f/2pQStr/3JsHK\n\nInstagram\nhttps://e
+ cal.ai/f/2pQSv9/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQSvT/3JsHK\n\n管
+ 理我的 ECAL\nhttps://ecal.ai/f/2pQSyc/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:冰沙王中心\, 新奥尔良\, 路易斯安那州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270101T010000Z
+DTEND:20270101T033000Z
+SUMMARY:🏀 洛杉矶湖人 @ 新奥尔良鹈鹕
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa8848aa150b0f
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：GCSEN / WVUE\, Spectru
+ m SportsNet\, 新奥尔良鹈鹕+\, Spectrum SportsNet+\n\n📻 收听
+ 直播：SiriusXM\, WWL 870 AM / 105.3 FM\, ESPN LA 710/980 KFWB \n\n
+ 🗣️ 参与话题 #LakersvPelicans\n\n点击观看\nhttps://ecal.ai/f
+ /2pQSzL/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQSBv/3JsHK\n\nNBA数据\
+ nhttps://ecal.ai/f/2pQSC5/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQSCF/3Js
+ HK\n\nNBA 门票\nhttps://ecal.ai/f/2pQSDj/3JsHK\n\nFacebook\nhttps://ec
+ al.ai/f/2pQSFp/3JsHK\n\nX\nhttps://ecal.ai/f/2pQSG8/3JsHK\n\nInstagram\n
+ https://ecal.ai/f/2pQSH4/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQSHS/3JsHK
+ \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQSMm/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270308T033000Z
+DTEND:20270308T060000Z
+SUMMARY:🏀 布鲁克林篮网 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa8848ac4b21e4
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, Y
+ ES / DAZN\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, ESPN L
+ A 710/980 KFWB\, 101.9 FM / 660 AM \n\n🗣️ 参与话题 #NetsvLakers
+ \n\n点击观看\nhttps://ecal.ai/f/2pQZ3V/3JsHK\n\nNBA商店\nhttps://e
+ cal.ai/f/2pQZ4y/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQZ5w/3JsHK\n\nNB
+ A App\nhttps://ecal.ai/f/2pQZ61/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2
+ pQZ6R/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQZ7L/3JsHK\n\nX\nhttps://ec
+ al.ai/f/2pQZ8n/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQZ8X/3JsHK\n\nTik
+ Tok\nhttps://ecal.ai/f/2pQZ9G/3JsHK\n\n管理我的 ECAL\nhttps://ecal.a
+ i/f/2pQZcH/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:弗罗斯特银行中心\, 圣安东尼奥\, 德克萨斯州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20261128T023000Z
+DTEND:20261128T050000Z
+SUMMARY:🏀 洛杉矶湖人 @ 圣安东尼奥马刺
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7c99b154aa884cc92d1f0f
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA杯\, 西部C组  \n\n▶️ 观看直播：Prime Video\n\
+ n📻 收听直播：SiriusXM\, WOAI/KXTN\, ESPN LA 710/980 KFWB \n\n
+ 🗣️ 参与话题 #LakersvSpurs\n\n点击观看\nhttps://ecal.ai/f/2n
+ vt45/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2nvt4t/3JsHK\n\nNBA数据\nht
+ tps://ecal.ai/f/2nvt4P/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2nvt58/3JsHK\
+ n\nNBA 门票\nhttps://ecal.ai/f/2nvt5w/3JsHK\n\nFacebook\nhttps://ecal.
+ ai/f/2nvt5V/3JsHK\n\nX\nhttps://ecal.ai/f/2nvt68/3JsHK\n\nInstagram\nhtt
+ ps://ecal.ai/f/2nvt6m/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2nvt6F/3JsHK\n\
+ n管理我的 ECAL\nhttps://ecal.ai/f/2nvt7Y/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:丰田中心\, 休斯顿\, 德克萨斯州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20261201T003000Z
@@ -2169,8 +1747,218 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270123T030000Z
+DTEND:20270123T053000Z
+SUMMARY:🏀 萨克拉门托国王 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa8848ac4b21dc
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, N
+ BCSCA/PCK-萨克拉门托国王\, Spectrum SportsNet+\n\n📻 收听直
+ 播：SiriusXM\, ESPN LA 710/980 KFWB\, 萨克拉门托国王 Radio \n\n
+ 🗣️ 参与话题 #KingsvLakers\n\n点击观看\nhttps://ecal.ai/f/2p
+ QVJ7/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQVJB/3JsHK\n\nNBA数据\nht
+ tps://ecal.ai/f/2pQVKh/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQVL4/3JsHK\
+ n\nNBA 门票\nhttps://ecal.ai/f/2pQVLX/3JsHK\n\nFacebook\nhttps://ecal.
+ ai/f/2pQVNg/3JsHK\n\nX\nhttps://ecal.ai/f/2pQVP1/3JsHK\n\nInstagram\nhtt
+ ps://ecal.ai/f/2pQVQ1/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQVQs/3JsHK\n\
+ n管理我的 ECAL\nhttps://ecal.ai/f/2pQVSW/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20261222T030000Z
+DTEND:20261222T053000Z
+SUMMARY:🏀 印第安纳步行者 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa8848aa150b0e
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBA TV\, Spectrum Spor
+ tsNet\, DAZN-印第安纳步行者\, Spectrum SportsNet+\n\n📻 收听
+ 直播：SiriusXM\, ESPN LA 710/980 KFWB\, 93.5/107.5 The Fan \n\n🗣
+ ️ 参与话题 #PacersvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQRG
+ s/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQRGP/3JsHK\n\nNBA数据\nhttps
+ ://ecal.ai/f/2pQRHv/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQRJk/3JsHK\n\n
+ NBA 门票\nhttps://ecal.ai/f/2pQRK5/3JsHK\n\nFacebook\nhttps://ecal.ai/
+ f/2pQRLj/3JsHK\n\nX\nhttps://ecal.ai/f/2pQRLX/3JsHK\n\nInstagram\nhttps:
+ //ecal.ai/f/2pQRMJ/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQRNr/3JsHK\n\n
+ 管理我的 ECAL\nhttps://ecal.ai/f/2pQRQR/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20261224T030000Z
+DTEND:20261224T053000Z
+SUMMARY:🏀 丹佛掘金 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa884dc5570ab7
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Prime Video\, Spectrum
+  SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, ESPN 
+ LA 710/980 KFWB\, Altitude Sports Radio 92.5 FM \n\n🗣️ 参与话题
+  #NuggetsvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQS2T/3JsHK\n\nNBA
+ 商店\nhttps://ecal.ai/f/2pQS3x/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2
+ pQS4y/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQS5c/3JsHK\n\nNBA 门票\nht
+ tps://ecal.ai/f/2pQS5Y/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQS6S/3JsHK
+ \n\nX\nhttps://ecal.ai/f/2pQS7D/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2p
+ QS8d/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQS9d/3JsHK\n\n管理我的 ECA
+ L\nhttps://ecal.ai/f/2pQSbZ/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270118T020000Z
+DTEND:20270118T043000Z
+SUMMARY:🏀 密尔沃基雄鹿 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa884dc5570abe
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, M
+ Y24\, Spectrum SportsNet+\, 密尔沃基雄鹿+\n\n📻 收听直播：S
+ iriusXM\, ESPN LA 710/980 KFWB\, AM 620 WTMJ \n\n🗣️ 参与话题 #B
+ ucksvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQV2Z/3JsHK\n\nNBA商店
+ \nhttps://ecal.ai/f/2pQV3F/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQV4p/
+ 3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQV54/3JsHK\n\nNBA 门票\nhttps://
+ ecal.ai/f/2pQV5C/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQV6x/3JsHK\n\nX\
+ nhttps://ecal.ai/f/2pQV76/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQV7B/3
+ JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQV89/3JsHK\n\n管理我的 ECAL\nhtt
+ ps://ecal.ai/f/2pQV9Q/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270124T210000Z
+DTEND:20270124T233000Z
+SUMMARY:🏀 华盛顿奇才 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa884dc5570abf
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, M
+ NMT/Monumental+\, Spectrum SportsNet+\n\n📻 收听直播：SiriusXM\, 
+ ESPN LA 710/980 KFWB\, 106.7 The Fan/The Team 980 AM/Bloomberg 99.1 \n\n
+ 🗣️ 参与话题 #WizardsvLakers\n\n点击观看\nhttps://ecal.ai/f/
+ 2pQVTR/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQVVv/3JsHK\n\nNBA数据\n
+ https://ecal.ai/f/2pQVWf/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQVX2/3JsH
+ K\n\nNBA 门票\nhttps://ecal.ai/f/2pQVXP/3JsHK\n\nFacebook\nhttps://eca
+ l.ai/f/2pQVZd/3JsHK\n\nX\nhttps://ecal.ai/f/2pQVZQ/3JsHK\n\nInstagram\nh
+ ttps://ecal.ai/f/2pQW1g/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQW2R/3JsHK\
+ n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQW4y/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:麦迪逊广场花园\, 纽约\, 纽约州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270131T013000Z
+DTEND:20270131T040000Z
+SUMMARY:🏀 洛杉矶湖人 @ 纽约尼克斯
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa884dc5570ac2
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 AWS NBA Rivals Week  \n\n▶️ 观看直播：A
+ BC\n\n📻 收听直播：ESPN Radio\, SiriusXM\, 880 ESPN New York\, ES
+ PN LA 710/980 KFWB \n\n🗣️ 参与话题 #LakersvKnicks\n\n点击观
+ 看\nhttps://ecal.ai/f/2pQWp7/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQW
+ pQ/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQWqm/3JsHK\n\nNBA App\nhttps:
+ //ecal.ai/f/2pQWqV/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQWrg/3JsHK\n
+ \nFacebook\nhttps://ecal.ai/f/2pQWsm/3JsHK\n\nX\nhttps://ecal.ai/f/2pQWt
+ 5/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQWtR/3JsHK\n\nTikTok\nhttps://
+ ecal.ai/f/2pQWvw/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQWxM/3J
+ sHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:TD花园\, 波士顿\, 马萨诸塞州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270203T010000Z
@@ -2204,8 +1992,43 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270307T013000Z
+DTEND:20270307T040000Z
+SUMMARY:🏀 俄克拉荷马雷霆 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa8848ac4b21e3
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ABC\n\n📻 收听直
+ 播：ESPN Radio\, SiriusXM\, ESPN LA 710/980 KFWB\, WWLS 98.1FM 俄克
+ 拉荷马雷霆 \n\n🗣️ 参与话题 #ThundervLakers\n\n点击观看
+ \nhttps://ecal.ai/f/2pQYSF/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQYVg/
+ 3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQYVX/3JsHK\n\nNBA App\nhttps://e
+ cal.ai/f/2pQYWD/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQYX8/3JsHK\n\nF
+ acebook\nhttps://ecal.ai/f/2pQYY4/3JsHK\n\nX\nhttps://ecal.ai/f/2pQYYz/3
+ JsHK\n\nInstagram\nhttps://ecal.ai/f/2pQYZ8/3JsHK\n\nTikTok\nhttps://eca
+ l.ai/f/2pQYZY/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQZ39/3JsHK
+ \n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Xfinity Mobile Arena\, 费城\, 宾夕法尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270305T000000Z
@@ -2239,8 +2062,43 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270313T030000Z
+DTEND:20270313T053000Z
+SUMMARY:🏀 克利夫兰骑士 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30ce54aa8848ac4b21e5
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, D
+ AZN-克利夫兰骑士\, Spectrum SportsNet+\n\n📻 收听直播：Siri
+ usXM\, ESPN LA 710/980 KFWB\, WTAM 1100 / 100.7 WMMS / S: La Mega 1300 \
+ n\n🗣️ 参与话题 #CavsvLakers\n\n点击观看\nhttps://ecal.ai/f/
+ 2pQZnD/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQZqx/3JsHK\n\nNBA数据\n
+ https://ecal.ai/f/2pQZrk/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQZsc/3JsH
+ K\n\nNBA 门票\nhttps://ecal.ai/f/2pQZt8/3JsHK\n\nFacebook\nhttps://eca
+ l.ai/f/2pQZvg/3JsHK\n\nX\nhttps://ecal.ai/f/2pQZvT/3JsHK\n\nInstagram\nh
+ ttps://ecal.ai/f/2pQZwv/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQZxd/3JsHK\
+ n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQZzm/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270318T020000Z
@@ -2274,28 +2132,29 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261225T220000Z
-DTEND:20261226T003000Z
-SUMMARY:🏀 费城76人 @ 洛杉矶湖人
+DTSTART:20270320T020000Z
+DTEND:20270320T043000Z
+SUMMARY:🏀 亚特兰大老鹰 @ 洛杉矶湖人
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7b0fea54aa884cc83e45ea
+UID:6a7e30ce54aa8848ac4b21e7
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ABC\, ESPN\n\n📻 收
- 听直播：SiriusXM\, ESPN LA 710/980 KFWB\, 97.5 The Fanatic \n\n🗣
- ️ 参与话题 #SixersvLakers\n\n点击观看\nhttps://ecal.ai/f/2nrn4
- t/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2nrn4J/3JsHK\n\nNBA数据\nhttps
- ://ecal.ai/f/2nrn51/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2nrn5h/3JsHK\n\n
- NBA 门票\nhttps://ecal.ai/f/2nrn5z/3JsHK\n\nFacebook\nhttps://ecal.ai/
- f/2nrn68/3JsHK\n\nX\nhttps://ecal.ai/f/2nrn6r/3JsHK\n\nInstagram\nhttps:
- //ecal.ai/f/2nrn6H/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2nrn6V/3JsHK\n\n
- 管理我的 ECAL\nhttps://ecal.ai/f/2nrn7N/3JsHK\n\n
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, A
+ NF / Peachtree Sports Net / Prime Video - 亚特兰大老鹰\, Spectrum 
+ SportsNet+\n\n📻 收听直播：SiriusXM\, ESPN LA 710/980 KFWB\, WZGC
+  \n\n🗣️ 参与话题 #HawksvLakers\n\n点击观看\nhttps://ecal.ai
+ /f/2pR186/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pR18Z/3JsHK\n\nNBA数
+ 据\nhttps://ecal.ai/f/2pR19y/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR1bd
+ /3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pR1bP/3JsHK\n\nFacebook\nhttps:
+ //ecal.ai/f/2pR1cS/3JsHK\n\nX\nhttps://ecal.ai/f/2pR1dC/3JsHK\n\nInstagr
+ am\nhttps://ecal.ai/f/2pR1f9/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR1fY/3
+ JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR1hX/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -2308,100 +2167,29 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261124T224414Z
-DTSTAMP:20261124T224414Z
-LOCATION:弗罗斯特银行中心\, 圣安东尼奥\, 德克萨斯州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270207T013000Z
-DTEND:20270207T040000Z
-SUMMARY:🏀 洛杉矶湖人 @ 圣安东尼奥马刺
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30ce54aa8848ac4b21de
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：ABC\n\n📻 收听直
- 播：ESPN Radio\, SiriusXM\, WOAI/KXTN\, ESPN LA 710/980 KFWB \n\n🗣
- ️ 参与话题 #LakersvSpurs\n\n点击观看\nhttps://ecal.ai/f/2pQX7F
- /3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQX8h/3JsHK\n\nNBA数据\nhttps:
- //ecal.ai/f/2pQX9c/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQX9Z/3JsHK\n\nN
- BA 门票\nhttps://ecal.ai/f/2pQXbz/3JsHK\n\nFacebook\nhttps://ecal.ai/f
- /2pQXcv/3JsHK\n\nX\nhttps://ecal.ai/f/2pQXdv/3JsHK\n\nInstagram\nhttps:/
- /ecal.ai/f/2pQXf8/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQXfC/3JsHK\n\n管
- 理我的 ECAL\nhttps://ecal.ai/f/2pQXhB/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Paycom中心\, 俄克拉荷马城\, 俄克拉荷马州
-X-ECAL-SCHEDULE:
-DTSTART:20261207T000000Z
-DTEND:20261207T023000Z
-SUMMARY:🏀 洛杉矶湖人 @ 俄克拉荷马雷霆
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6b0aa3d654aa88396b203e8c
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：KSBI 俄克拉荷马
- 雷霆\, Spectrum SportsNet\, 俄克拉荷马雷霆+\, Spectrum SportsNe
- t+\n\n📻 收听直播：SiriusXM\, WWLS/WKY\, ESPN LA 710/980 KFWB \n\
- n🗣️ 参与话题 #LakersvThunder\n\n点击观看\nhttps://ecal.ai/f
- /2yCzXQ/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2yCzXW/3JsHK\n\nNBA数据\
- nhttps://ecal.ai/f/2yCzY7/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2yCzY9/3Js
- HK\n\nNBA 门票\nhttps://ecal.ai/f/2yCzYf/3JsHK\n\nFacebook\nhttps://ec
- al.ai/f/2yCzYk/3JsHK\n\nX\nhttps://ecal.ai/f/2yCzYp/3JsHK\n\nInstagram\n
- https://ecal.ai/f/2yCzYt/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2yCzYD/3JsHK
- \n\n管理我的 ECAL\nhttps://ecal.ai/f/2yCzYS/3JsHK\n\n
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
 LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:
-DTSTART:20261211T030000Z
-DTEND:20261211T053000Z
-SUMMARY:🏀 犹他爵士 @ 洛杉矶湖人
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270410T020000Z
+DTEND:20270410T043000Z
+SUMMARY:🏀 明尼苏达森林狼 @ 洛杉矶湖人
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6b0aa3d654aa88396b203e8d
+UID:6a7e30ce54aa884dc5570ad0
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, K
- JZZ\, Spectrum SportsNet+\, 犹他爵士+\n\n📻 收听直播：SiriusX
- M\, ESPN LA 710/980 KFWB\, KSL 97.5 FM / S: KTUB \n\n🗣️ 参与话
- 题 #JazzvLakers\n\n点击观看\nhttps://ecal.ai/f/2yCzZ1/3JsHK\n\nNBA
- 商店\nhttps://ecal.ai/f/2yCzZ5/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2
- yCzZ8/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2yCzZc/3JsHK\n\nNBA 门票\nht
- tps://ecal.ai/f/2yCzZg/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2yCzZj/3JsHK
- \n\nX\nhttps://ecal.ai/f/2yCzZm/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2y
- CzZq/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2yCzZt/3JsHK\n\n管理我的 ECA
- L\nhttps://ecal.ai/f/2yCzZC/3JsHK\n\n
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+ ARE 11/DAZN-明尼苏达森林狼\, Spectrum SportsNet+\n\n📻 收听
+ 直播：SiriusXM\, ESPN LA 710/980 KFWB\, 明尼苏达森林狼 App / i
+ Heart Radio \n\n🗣️ 参与话题 #WolvesvLakers\n\n点击观看\nhtt
+ ps://ecal.ai/f/2pR33C/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pR34z/3JsHK
+ \n\nNBA数据\nhttps://ecal.ai/f/2pR35c/3JsHK\n\nNBA App\nhttps://ecal.a
+ i/f/2pR366/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pR36S/3JsHK\n\nFacebo
+ ok\nhttps://ecal.ai/f/2pR38X/3JsHK\n\nX\nhttps://ecal.ai/f/2pR39P/3JsHK\
+ n\nInstagram\nhttps://ecal.ai/f/2pR3bx/3JsHK\n\nTikTok\nhttps://ecal.ai/
+ f/2pR3cv/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pR3fG/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -2414,30 +2202,29 @@ DESCRIPTION:比赛提醒
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:盖恩布里奇球馆\, 印第安纳波利斯\, 印第安纳州
-X-ECAL-SCHEDULE:
-DTSTART:20270129T000000Z
-DTEND:20270129T023000Z
-SUMMARY:🏀 洛杉矶湖人 @ 印第安纳步行者
+LAST-MODIFIED:20261210T033444Z
+DTSTAMP:20261210T033444Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DTSTART:20270407T020000Z
+DTEND:20270407T043000Z
+SUMMARY:🏀 达拉斯独行侠 @ 洛杉矶湖人
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a7e30cd54aa884dc5570ac1
+UID:6a7e30ce54aa8848ac4b21ec
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：WXIN FOX 59/DAZN-印
- 第安纳步行者\, Spectrum SportsNet\, Spectrum SportsNet+\n\n📻 
- 收听直播：SiriusXM\, 93.5/107.5 The Fan\, ESPN LA 710/980 KFWB \n\n
- 🗣️ 参与话题 #LakersvPacers\n\n点击观看\nhttps://ecal.ai/f/2
- pQWfp/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQWfS/3JsHK\n\nNBA数据\nh
- ttps://ecal.ai/f/2pQWgC/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQWhh/3JsHK
- \n\nNBA 门票\nhttps://ecal.ai/f/2pQWhN/3JsHK\n\nFacebook\nhttps://ecal
- .ai/f/2pQWjy/3JsHK\n\nX\nhttps://ecal.ai/f/2pQWkf/3JsHK\n\nInstagram\nht
- tps://ecal.ai/f/2pQWkS/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQWlp/3JsHK\n
- \n管理我的 ECAL\nhttps://ecal.ai/f/2pQWn8/3JsHK\n\n
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, K
+ FAA\, Spectrum SportsNet+\, MavsTV+\n\n📻 收听直播：SiriusXM\, ES
+ PN LA 710/980 KFWB\, 105.3 The Fan / S: KFZO-FM \n\n🗣️ 参与话题
+  #MavsvLakers\n\n点击观看\nhttps://ecal.ai/f/2pR2DW/3JsHK\n\nNBA商
+ 店\nhttps://ecal.ai/f/2pR2Fv/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pR2
+ Gj/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pR2GV/3JsHK\n\nNBA 门票\nhttps
+ ://ecal.ai/f/2pR2HB/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pR2JB/3JsHK\n\
+ nX\nhttps://ecal.ai/f/2pR2Kk/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2pR2K
+ V/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pR2Mq/3JsHK\n\n管理我的 ECAL\n
+ https://ecal.ai/f/2pR2PX/3JsHK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
