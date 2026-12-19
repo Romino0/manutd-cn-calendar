@@ -184,41 +184,6 @@ LAST-MODIFIED:20261216T212200Z
 DTSTAMP:20261216T212200Z
 LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20261228T020000Z
-DTEND:20261228T043000Z
-SUMMARY:🏀 孟菲斯灰熊 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa884dc5570ab8
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Spectrum SportsNet\, D
- AZN-孟菲斯灰熊\, Spectrum SportsNet+\n\n📻 收听直播：SiriusX
- M\, ESPN LA 710/980 KFWB\, ESPN 92.9FM/680AM \n\n🗣️ 参与话题 #G
- rizzliesvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQSd4/3JsHK\n\nNBA
- 商店\nhttps://ecal.ai/f/2pQSdn/3JsHK\n\nNBA数据\nhttps://ecal.ai/f/2
- pQSdY/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQSfL/3JsHK\n\nNBA 门票\nht
- tps://ecal.ai/f/2pQSgk/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQShK/3JsHK
- \n\nX\nhttps://ecal.ai/f/2pQSjk/3JsHK\n\nInstagram\nhttps://ecal.ai/f/2p
- QSjT/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQSkK/3JsHK\n\n管理我的 ECA
- L\nhttps://ecal.ai/f/2pQSmV/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261216T212200Z
-DTSTAMP:20261216T212200Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20261230T033000Z
 DTEND:20261230T060000Z
 SUMMARY:🏀 休斯顿火箭 @ 洛杉矶湖人
@@ -2121,6 +2086,42 @@ DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBCSCA/PCK-萨克拉
  al.ai/f/2pQVqw/3JsHK\n\nX\nhttps://ecal.ai/f/2pQVrg/3JsHK\n\nInstagram\n
  https://ecal.ai/f/2pQVrQ/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQVsn/3JsHK
  \n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQVvl/3JsHK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:
+DTSTART:20261228T020000Z
+DTEND:20261228T043000Z
+SUMMARY:🏀 孟菲斯灰熊 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa884dc5570ab8
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：NBA TV\, Spectrum Spor
+ tsNet\, DAZN-孟菲斯灰熊\, Spectrum SportsNet+\n\n📻 收听直播
+ ：SiriusXM\, ESPN LA 710/980 KFWB\, ESPN 92.9FM/680AM \n\n🗣️ 参
+ 与话题 #GrizzliesvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQSd4/3J
+ sHK\n\nNBA商店\nhttps://ecal.ai/f/2pQSdn/3JsHK\n\nNBA数据\nhttps://e
+ cal.ai/f/2pQSdY/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQSfL/3JsHK\n\nNBA 
+ 门票\nhttps://ecal.ai/f/2pQSgk/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2p
+ QShK/3JsHK\n\nX\nhttps://ecal.ai/f/2pQSjk/3JsHK\n\nInstagram\nhttps://ec
+ al.ai/f/2pQSjT/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQSkK/3JsHK\n\n管理
+ 我的 ECAL\nhttps://ecal.ai/f/2pQSmV/3JsHK\n\n
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
