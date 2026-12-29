@@ -323,41 +323,6 @@ LAST-MODIFIED:20261216T212200Z
 DTSTAMP:20261216T212200Z
 LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
-DTSTART:20270108T030000Z
-DTEND:20270108T053000Z
-SUMMARY:🏀 波士顿凯尔特人 @ 洛杉矶湖人
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a7e30cd54aa884dc5570abc
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Prime Video\, Spectrum
-  SportsNet\, Spectrum SportsNet+\n\n📻 收听直播：ESPN Radio\, Sir
- iusXM\, ESPN LA 710/980 KFWB\, 98.5 The Sports Hub \n\n🗣️ 参与话
- 题 #CelticsvLakers\n\n点击观看\nhttps://ecal.ai/f/2pQT9R/3JsHK\n\nN
- BA商店\nhttps://ecal.ai/f/2pQTbn/3JsHK\n\nNBA数据\nhttps://ecal.ai/f
- /2pQTc4/3JsHK\n\nNBA App\nhttps://ecal.ai/f/2pQTcL/3JsHK\n\nNBA 门票\n
- https://ecal.ai/f/2pQTdx/3JsHK\n\nFacebook\nhttps://ecal.ai/f/2pQTfB/3Js
- HK\n\nX\nhttps://ecal.ai/f/2pQTg7/3JsHK\n\nInstagram\nhttps://ecal.ai/f/
- 2pQTgF/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQTh4/3JsHK\n\n管理我的 E
- CAL\nhttps://ecal.ai/f/2pQTjF/3JsHK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:比赛提醒
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261216T212200Z
-DTSTAMP:20261216T212200Z
-LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
-X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 DTSTART:20270109T030000Z
 DTEND:20270109T053000Z
 SUMMARY:🏀 底特律活塞 @ 洛杉矶湖人
@@ -2122,6 +2087,43 @@ DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：TV 64/DAZN-夏洛特
  HK\n\nX\nhttps://ecal.ai/f/2pQWFl/3JsHK\n\nInstagram\nhttps://ecal.ai/f/
  2pQWG5/3JsHK\n\nTikTok\nhttps://ecal.ai/f/2pQWGG/3JsHK\n\n管理我的 E
  CAL\nhttps://ecal.ai/f/2pQWJZ/3JsHK\n\n
+X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Crypto.com球馆\, 洛杉矶\, 加利福尼亚州
+X-ECAL-SCHEDULE:
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+SUMMARY:🏀 波士顿凯尔特人 @ 洛杉矶湖人
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a7e30cd54aa884dc5570abc
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:NBA常规赛 \n\n▶️ 观看直播：Prime Video\, Spectrum
+  SportsNet\, NBCSB/PCK-波士顿凯尔特人\, Spectrum SportsNet+\n\n
+ 📻 收听直播：ESPN Radio\, SiriusXM\, ESPN LA 710/980 KFWB\, 98.5 
+ The Sports Hub \n\n🗣️ 参与话题 #CelticsvLakers\n\n点击观看\
+ nhttps://ecal.ai/f/2pQT9R/3JsHK\n\nNBA商店\nhttps://ecal.ai/f/2pQTbn/3
+ JsHK\n\nNBA数据\nhttps://ecal.ai/f/2pQTc4/3JsHK\n\nNBA App\nhttps://ec
+ al.ai/f/2pQTcL/3JsHK\n\nNBA 门票\nhttps://ecal.ai/f/2pQTdx/3JsHK\n\nFa
+ cebook\nhttps://ecal.ai/f/2pQTfB/3JsHK\n\nX\nhttps://ecal.ai/f/2pQTg7/3J
+ sHK\n\nInstagram\nhttps://ecal.ai/f/2pQTgF/3JsHK\n\nTikTok\nhttps://ecal
+ .ai/f/2pQTh4/3JsHK\n\n管理我的 ECAL\nhttps://ecal.ai/f/2pQTjF/3JsHK\
+ n\n
 X-ECAL-SCHEDULE:6616137a6b0e5d5b1d48c57d
 BEGIN:VALARM
 TRIGGER:-P1DT
